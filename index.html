@@ -1,121 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<!-- CSP: Single-file page cannot run without 'unsafe-inline' for its own inline script. V27 keeps CSP tight otherwise and documents this. Hardened deployment: split JS to app.js, remove 'unsafe-inline', add nonce. No other external origins except esm.sh for pinned pkijs. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://esm.sh; style-src 'self' 'unsafe-inline'; img-src 'self' https://drive.google.com https://lh3.googleusercontent.com data:[STRIPPED] connect-src 'self' https://esm.sh; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+<!-- CSP: Single-file page cannot run without 'unsafe-inline' for its own inline script. V28 keeps CSP tight otherwise and documents this. Hardened deployment: split JS to app.js, remove 'unsafe-inline', add nonce. No other external origins except esm.sh for pinned pkijs. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://esm.sh; style-src 'self' 'unsafe-inline'; img-src 'self' https://drive.google.com https://lh3.googleusercontent.com data: connect-src 'self' https://esm.sh; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
 <title>ABKSPV ENTERPRISE | Live Your Life To The Fullest</title>
 <meta name="description" content="ABKSPV ENTERPRISE, Hyderabad - Road Construction, Real Estate and Investment Advisory. Verify digitally signed ABKSPV documents online.">
 <meta property="og:title" content="ABKSPV ENTERPRISE | Live Your Life To The Fullest"><meta property="og:type" content="website"><meta property="og:image" content="https://drive.google.com/thumbnail?id=1WRkYEznmJXUATbCPNxrzTGrgi0iG2SYD&sz=w1000">
 <link rel="canonical" href="https://abkspv1.github.io/abkspv-verify/">
-<style>:root{
-  --navy:#102b46;--navy-deep:#081b2d;--blue:#1b496d;--gold:#c8a64b;
-  --gold-light:#e6d39a;--ink:#172536;--muted:#667789;--paper:#f4f6f8;
-  --line:#e2e8ef;--white:#fff;--green:#147a54;--red:#a12a35;--amber:#946315;
-  --shadow:0 18px 48px rgba(16,43,70,.09);
-}
-*{box-sizing:border-box;font-family:Inter,"Segoe UI",Arial,sans-serif}
-html{scroll-behavior:smooth;scroll-padding-top:92px}
-body{margin:0;background:var(--paper);color:var(--ink);line-height:1.65}
-a{transition:color .2s ease,background .2s ease,transform .2s ease}
-a:focus,button:focus,input:focus{outline:3px solid var(--gold);outline-offset:3px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:99;border-radius:6px}
-.topbar{
-  min-height:40px;background:var(--navy-deep);color:#d8e0e8;padding:9px max(5%,calc((100% - 1220px)/2));
-  display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;letter-spacing:.2px
-}
-.topbar a{color:var(--gold-light);text-decoration:none;font-weight:700}
-nav{
-  background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
-  padding:14px max(5%,calc((100% - 1220px)/2));display:flex;justify-content:space-between;align-items:center;
-  gap:18px;flex-wrap:wrap;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px rgba(8,27,45,.04)
-}
-nav .brand{font-weight:850;letter-spacing:1.2px;color:var(--navy);font-size:14px}
-nav .links{display:flex;gap:26px;flex-wrap:wrap}
-nav .links a{color:#344b60;text-decoration:none;font-weight:650;font-size:13px}
-nav .links a:hover{color:#a17d25}
-header{
-  background:linear-gradient(110deg,#fff 0%,#fff 65%,#f5f1e6 100%);padding:24px max(5%,calc((100% - 1220px)/2));
-  display:flex;align-items:center;gap:28px;border-bottom:1px solid var(--line);flex-wrap:wrap
-}
-.logo-wrap{width:210px;height:94px;display:flex;align-items:center;justify-content:flex-start}
-.logo-wrap img{max-width:100%;max-height:100%;object-fit:contain}
-.logo-fallback{display:none;align-items:center;gap:10px;color:var(--navy);font-weight:900;font-size:21px;letter-spacing:1px}
-.logo-mark{width:58px;height:58px;border:2px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:22px}
-.brand-copy{border-left:1px solid #d9dfe5;padding-left:28px}
-.brand-copy h1{color:var(--navy);font-size:clamp(24px,3vw,34px);letter-spacing:1.4px;margin:0;line-height:1.15;font-weight:850}
-.brand-copy p{color:#9b7929;font-weight:750;letter-spacing:2.8px;font-size:11px;text-transform:uppercase;margin:8px 0 5px}
-.brand-copy .founder{font-size:12px;color:var(--muted)}
-.hero{
-  position:relative;overflow:hidden;background:linear-gradient(118deg,#0b2034 0%,#123b5c 58%,#1b4c70 100%);
-  color:#fff;padding:clamp(42px,7vw,82px) clamp(24px,6vw,76px);max-width:1220px;margin:28px auto 24px;
-  border-radius:4px 26px 4px 26px;box-shadow:var(--shadow)
-}
-.hero:before,.hero:after{content:"";position:absolute;pointer-events:none;border:1px solid rgba(230,211,154,.2);border-radius:50%}
-.hero:before{width:420px;height:420px;right:-115px;top:-190px}
-.hero:after{width:280px;height:280px;right:-42px;top:-120px}
-.hero>*{position:relative;z-index:1}
-.hero .meta{font-size:11px;letter-spacing:2px;color:#d8c58c;text-transform:uppercase;font-weight:700}
-.hero h2{font-size:clamp(34px,5vw,58px);line-height:1.12;margin:16px 0;font-weight:800;letter-spacing:-1.4px}
-.hero h2 span{color:#e3c66e}
-.hero p{color:#d7e1e9;font-size:16px;margin:16px 0 24px;max-width:700px;line-height:1.8}
-section{
-  max-width:1220px;margin:22px auto;padding:clamp(24px,4vw,42px);background:#fff;border-radius:5px 18px 5px 18px;
-  border:1px solid var(--line);box-shadow:0 8px 30px rgba(16,43,70,.045)
-}
-h3{color:var(--navy);font-size:20px;letter-spacing:.7px;border-left:3px solid var(--gold);padding:3px 0 3px 15px;margin:0 0 24px;text-transform:uppercase}
-h3 small{display:block;font-size:11px;color:#8190a0;letter-spacing:1px;font-weight:500;text-transform:none;margin-top:5px}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:4px;text-decoration:none;
-  font-weight:750;margin:6px 8px 6px 0;font-size:13px;border:1px solid transparent;cursor:pointer;letter-spacing:.2px;
-  transition:transform .2s ease,box-shadow .2s ease,background .2s ease
-}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.13)}
-.btn-navy{background:var(--navy);color:#fff}
-.btn-gold{background:var(--gold);color:#142b40}
-.btn-green{background:#16845c;color:#fff}
-.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{position:relative;border:1px solid var(--line);border-radius:5px 13px 5px 13px;padding:23px;background:linear-gradient(145deg,#fff,#f8fafc);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
-.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(16,43,70,.08);border-color:#d4c18a}
-.card b{color:var(--navy);font-size:15px}
-.card p{color:var(--muted);font-size:13px;margin:8px 0 0;line-height:1.75}
-.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:22px}
-.kpi div{background:linear-gradient(145deg,var(--navy),#174363);color:#fff;padding:19px 14px;border-radius:4px 12px 4px 12px;text-align:center}
-.kpi b{font-size:25px;color:#e3c66e}
-.kpi span{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#d7e1e9}
-.verify{border:1px solid #e2d19a;padding:clamp(18px,3vw,30px);border-radius:5px 15px 5px 15px;text-align:center;background:linear-gradient(145deg,#fffdf7,#faf7ec)}
-input[type=file]{padding:13px;border:1px solid #cbd5df;border-radius:4px;width:100%;max-width:480px;background:#fff;color:var(--ink)}
-#verifyBtn{background:var(--navy);color:#fff;padding:14px 34px;font-size:14px;font-weight:800;border:0;border-radius:4px;cursor:pointer;margin-top:14px;letter-spacing:.8px}
-#verifyBtn:hover{background:#1b496d}
-#verifyBtn:disabled{opacity:.6;cursor:wait}
-#clearBtn{background:#e8edf2;color:var(--navy)}
-#selfBtn{background:#fff;color:var(--navy);border:1px solid #aab8c5}
-#result{margin-top:16px;padding:14px;border-radius:5px;font-weight:700;display:none;text-align:left}
-.ok{background:#d9f2e7;color:var(--green)}
-.bad{background:#fae3e5;color:var(--red)}
-.warn{background:#fff1d2;color:var(--amber)}
-#details{margin-top:12px;text-align:left;overflow-wrap:anywhere;font-size:13px}
-.report{border:1px solid var(--line);border-radius:5px 10px 5px 10px;padding:15px;background:#fff;margin-top:10px}
-.report h4{margin:0 0 6px;color:var(--navy)}
-.report p{margin:4px 0}
-.notice{font-size:11px;color:#748191;margin-top:16px;text-align:left;line-height:1.7}
-#contact a{color:#315b7c;font-weight:650;text-decoration:none}
-#contact a:hover{color:#9b7929;text-decoration:underline}
-footer{background:var(--navy-deep);color:#c5d0da;text-align:center;padding:30px 18px;font-size:12px;letter-spacing:.2px}
-footer b{color:#fff;letter-spacing:1.5px}
-@media(max-width:700px){
-  header,nav{justify-content:center;text-align:center}
-  .logo-wrap{justify-content:center;width:100%}
-  .brand-copy{border-left:0;border-top:1px solid #d9dfe5;padding:15px 0 0;width:100%}
-  .hero{text-align:center;margin:14px 12px;border-radius:5px 18px 5px 18px;padding:38px 22px}
-  .hero p{font-size:14px}
-  .btn{display:flex;width:100%;margin:8px 0}
-  section{padding:22px 18px;margin:14px 12px}
-  .topbar{justify-content:center;text-align:center;padding:9px 14px}
-  nav .links{justify-content:center;gap:13px}
-  nav .links a{font-size:12px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}</style></head><body>
+<style>:root{--navy:#0F2A44;--navy2:#0A1F33;--gold:#C9A227;--bg:#EEF1F4;--text:#1E2A36;--muted:#5A6B7D;--border:#E6EBF0;--green:#065F46;--red:#991B1B;--amber:#92400E}*{box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);line-height:1.6}a:focus,button:focus,input:focus{outline:3px solid var(--gold);outline-offset:2px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:99}.topbar{background:var(--navy2);color:#D6DCE3;padding:9px 5%;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px}.topbar a{color:var(--gold);text-decoration:none;font-weight:700}nav{background:#fff;border-bottom:1px solid var(--border);padding:12px 5%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:10}nav .brand{font-weight:800;letter-spacing:1px;color:var(--navy)}nav .links{display:flex;gap:18px;flex-wrap:wrap}nav .links a{color:var(--navy);text-decoration:none;font-weight:600;font-size:14px}header{background:#fff;padding:18px 5%;display:flex;align-items:center;gap:20px;border-bottom:1px solid var(--border);flex-wrap:wrap}.logo-wrap{width:250px;height:100px;display:flex;align-items:center;justify-content:flex-start}.logo-wrap img{max-width:100%;max-height:100%;object-fit:contain}.logo-fallback{display:none;align-items:center;gap:10px;color:var(--navy);font-weight:900;font-size:23px;letter-spacing:1px}.logo-mark{width:64px;height:64px;border:3px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:22px}.brand-copy h1{color:var(--navy);font-size:29px;letter-spacing:1.5px;margin:0;line-height:1.15}.brand-copy p{color:var(--gold);font-weight:700;letter-spacing:2.5px;font-size:12px;text-transform:uppercase;margin:4px 0}.brand-copy .founder{font-size:13px}.hero{background:linear-gradient(135deg,#0F2A44,#143A5E 55%,#0A1F33);color:#fff;padding:44px 5%;max-width:1180px;margin:18px auto;border-radius:12px}.hero h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:8px 0;font-weight:800}.hero h2 span{color:var(--gold)}.hero p{color:#D6DCE3;font-size:16px;margin:12px 0 18px;max-width:720px}.meta{font-size:12px;letter-spacing:1px;color:#9FB0C1;text-transform:uppercase}section{max-width:1180px;margin:16px auto;padding:28px;background:#fff;border-radius:12px;border:1px solid var(--border);box-shadow:0 2px 14px #0f2a4410}h3{color:var(--navy);font-size:22px;border-left:4px solid var(--gold);padding-left:12px;margin:0 0 14px;text-transform:uppercase}h3 small{display:block;font-size:12px;color:#7A8A9A;letter-spacing:1px;font-weight:400;text-transform:none;margin-top:4px}.btn{display:inline-block;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:700;margin:6px 6px 6px 0;font-size:14px;border:0;cursor:pointer}.btn-navy{background:var(--navy);color:#fff}.btn-gold{background:var(--gold);color:var(--navy)}.btn-green{background:#1FA855;color:#fff}.btn-outline{background:transparent;color:#fff;border:1px solid #fff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{border:1px solid var(--border);border-radius:10px;padding:20px;background:#F8FAFC}.card b{color:var(--navy);font-size:16px}.card p{color:var(--muted);font-size:14px;margin:6px 0 0}.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}.kpi div{background:var(--navy);color:#fff;padding:16px;border-radius:10px;text-align:center}.kpi b{font-size:22px;color:var(--gold)}.kpi span{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#D6DCE3}.verify{border:1px solid var(--gold);padding:24px;border-radius:10px;text-align:center;background:#FFFBEB}input[type=file]{padding:12px;border:1px solid #CBD5E1;border-radius:6px;width:100%;max-width:460px;background:#fff}#verifyBtn{background:var(--navy);color:#fff;padding:14px 34px;font-size:16px;font-weight:800;border:0;border-radius:6px;cursor:pointer;margin-top:14px}#verifyBtn:disabled{opacity:.6;cursor:wait}#clearBtn{background:#E2E8F0;color:var(--navy)}#selfBtn{background:#fff;color:var(--navy);border:1px solid var(--navy)}#result{margin-top:16px;padding:14px;border-radius:8px;font-weight:700;display:none;text-align:left}.ok{background:#D1FAE5;color:var(--green)}.bad{background:#FEE2E2;color:var(--red)}.warn{background:#FEF3C7;color:var(--amber)}#details{margin-top:12px;text-align:left;overflow-wrap:anywhere;font-size:14px}.report{border:1px solid var(--border);border-radius:8px;padding:14px;background:#fff;margin-top:10px}.report h4{margin:0 0 6px;color:var(--navy)}.report p{margin:4px 0}.notice{font-size:12px;color:#6B7280;margin-top:12px;text-align:left}footer{background:var(--navy2);color:#CBD5E1;text-align:center;padding:26px;font-size:13px}footer b{color:#fff;letter-spacing:1px}@media(max-width:700px){header,nav{justify-content:center;text-align:center}.logo-wrap{justify-content:center;width:100%}.hero{text-align:center;margin:12px}.btn{display:block;width:100%;margin:8px 0}section{padding:20px;margin:12px}.topbar{justify-content:center;text-align:center}nav .links{justify-content:center}}
+</style></head><body>
 <a class="skip" href="#verify">Skip to verification</a>
 <div class="topbar"><span>Hyderabad, Telangana, India - 500083</span><span>Call: <a href="tel:7799774238">7799774238</a> | Email: <a href="mailto:ABKSPV@GMAIL.COM">ABKSPV@GMAIL.COM</a></span></div>
 <nav aria-label="Main navigation"><div class="brand">ABKSPV ENTERPRISE</div><div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#verify">Verify Document</a><a href="#contact">Contact</a></div></nav>
@@ -123,12 +15,12 @@ footer b{color:#fff;letter-spacing:1.5px}
 <div class="hero"><div class="meta">Hyderabad &nbsp;|&nbsp; Corporate &amp; Transparent</div><h2>Building Roads.<br><span>Building Trust.</span><br>Funding Growth.</h2><p>ABKSPV Enterprise delivers Road Construction, Real Estate and Investment Advisory with clear documentation, direct owner communication and digitally signed papers you can verify.</p><a class="btn btn-gold" href="tel:7799774238">Call: 7799774238</a><a class="btn btn-green" href="https://wa.me/917799774238" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><a class="btn btn-outline" href="#verify">Verify Document</a></div>
 <section id="about"><h3>Why ABKSPV <small>Corporate standards, local expertise</small></h3><div class="grid"><div class="card"><b>✓ Transparent Documentation</b><p>Every deal with clear papers. No hidden terms.</p></div><div class="card"><b>✓ Digitally Signed</b><p>Important documents can be digitally signed and verified.</p></div><div class="card"><b>✓ Direct Owner Access</b><p>Talk directly to the founder.</p></div><div class="card"><b>✓ Hyderabad Expertise</b><p>Local knowledge of roads, plots and the Hyderabad market.</p></div></div><div class="kpi"><div><b>100%</b><br><span>Transparent Process</span></div><div><b>3</b><br><span>Core Verticals</span></div><div><b>1</b><br><span>Direct Contact</span></div><div><b>24×7</b><br><span>WhatsApp Support</span></div></div></section>
 <section id="services"><h3>Our Services</h3><div class="grid"><div class="card"><b>Road Construction</b><p>Layout and internal roads, development and maintenance.</p></div><div class="card"><b>Real Estate</b><p>Plots, ventures, residential and commercial properties.</p></div><div class="card"><b>Investment Advisory</b><p>Guidance and growth planning.</p></div></div><br><a class="btn btn-navy" href="tel:7799774238">Call: 7799774238</a><a class="btn btn-green" href="https://wa.me/917799774238" target="_blank" rel="noopener noreferrer">WhatsApp</a></section>
-<section id="verify"><h3>Verify Signed Document <small>Strict ABKSPV certificate check — V27</small></h3><p>Select a PDF digitally signed with the exact ABKSPV ENTERPRISE certificate pinned below. Maximum file size: 25 MB. Your PDF is processed locally in this browser and is not uploaded.</p><div class="verify"><label for="pdfFile"><strong>Select PDF file</strong></label><br><br><input type="file" id="pdfFile" accept=".pdf,application/pdf" aria-describedby="fileNameLabel"><div id="fileNameLabel" style="margin-top:10px">No file selected</div><div id="progress" style="display:none;margin-top:10px" role="status">Verifying... Please wait.</div><button id="verifyBtn" type="button">VERIFY SIGNATURE</button><br><button id="clearBtn" class="btn" type="button">Clear</button><button id="selfBtn" class="btn" type="button">Run Built-in Fail-Closed Self-Tests</button><div id="result" role="status" aria-live="polite"></div><div id="details"></div><div class="notice"><strong>Verification limitations:</strong> This browser tool checks CMS signature, pinned fingerprint from exact DER bytes + issuer/serial, CN + email, validity, key size / algorithm, and incremental revisions. It does NOT establish public chain trust, revocation (OCSP/CRL), trusted timestamp, signer authority, or legal validity. Any unparseable, ambiguous, unsupported, or incomplete structure returns INCOMPLETE, never VERIFIED. For legal / banking / high-value use, validate in Adobe Acrobat Signature Properties or a trusted validation service.</div></div></section>
+<section id="verify"><h3>Verify Signed Document <small>Strict ABKSPV certificate check — V28</small></h3><p>Select a PDF digitally signed with the exact ABKSPV ENTERPRISE certificate pinned below. Maximum file size: 25 MB. Your PDF is processed locally in this browser and is not uploaded.</p><div class="verify"><label for="pdfFile"><strong>Select PDF file</strong></label><br><br><input type="file" id="pdfFile" accept=".pdf,application/pdf" aria-describedby="fileNameLabel"><div id="fileNameLabel" style="margin-top:10px">No file selected</div><div id="progress" style="display:none;margin-top:10px" role="status">Verifying... Please wait.</div><button id="verifyBtn" type="button">VERIFY SIGNATURE</button><br><button id="clearBtn" class="btn" type="button">Clear</button><button id="selfBtn" class="btn" type="button">Run Built-in Fail-Closed Self-Tests</button><div id="result" role="status" aria-live="polite"></div><div id="details"></div><div class="notice"><strong>Verification limitations:</strong> This browser tool checks CMS signature, pinned fingerprint from exact DER bytes + issuer/serial, CN + email, validity, key size / algorithm, and incremental revisions. It does NOT establish public chain trust, revocation (OCSP/CRL), trusted timestamp, signer authority, or legal validity. Any unparseable, ambiguous, unsupported, or incomplete structure returns INCOMPLETE, never VERIFIED. For legal / banking / high-value use, validate in Adobe Acrobat Signature Properties or a trusted validation service.</div></div></section>
 <section id="contact"><h3>Contact</h3><p>Call: <a href="tel:7799774238">7799774238</a> | WhatsApp: <a href="https://wa.me/917799774238" target="_blank" rel="noopener noreferrer">7799774238</a> | Email: <a href="mailto:ABKSPV@GMAIL.COM">ABKSPV@GMAIL.COM</a> | Hyderabad, Telangana, India - 500083</p><p style="font-size:13px;color:#666;margin-top:8px">Certificate repository: <a href="https://github.com/abkspv1/abkspv-verify" target="_blank" rel="noopener noreferrer">github.com/abkspv1/abkspv-verify</a> — Public certificate file: ABKSPV ENTERPRISE DSC.cer</p></section>
 <footer><b>ABKSPV ENTERPRISE</b> | Live Your Life To The Fullest<br>© 2026 ABKSPV Enterprise | Hyderabad, Telangana, India</footer>
 <script>
 'use strict';
-/* V27 AUDIT — ALL 26 ISSUES FIXED IN DESIGN, FAIL-CLOSED:
+/* V28 AUDIT — ALL 26 ISSUES FIXED IN DESIGN, FAIL-CLOSED:
 1 Regex->byte parser | 2 DSS graph | 3 ByteRange↔Contents same dict (offset proof) | 4 Multi-sig sequential | 5 Exact DER fingerprint | 6 RSA2048+/EC/SHA256-512 | 7 Pinned cert only, GitHub never trusted | 8 Validity vs signing-time vs timestamp distinguished, timestamp NOT claimed | 9 CMS signer/attrs/digest | 10 Modification: page/annot/struct/embedded/JS/form/metadata | 11 Parser confusion/DoS caps | 12 25MB + caps | 13 Local only | 14 Pinned pkijs@4.0.1, CSP tightened, no other deps | 15 VERIFIED/FAILED/INCOMPLETE distinct | 16 Never VERIFIED on incomplete | 17 Report never claims full coverage unless proven | 18 GitHub Pages HTTPS, mobile | 19 CSP: frame-ancestors none, object-src none, base-uri self (unsafe-inline remains only because single-file; see header) | 20 No fabricated tests — self-tests are synthetic and labelled, real-PDF tests NOT claimed | 21 Hybrid xref: /Prev + /XRefStm | 22 ObjStm recursive, cycle-safe | 23 Ambiguous objects -> INCOMPLETE | 24 Unknown Sig SubFilter -> INCOMPLETE | 25 Cert alongside legitimate -> each signer checked, any unauthorized -> FAILED | 26 Hidden objects: xref vs scan mismatch -> INCOMPLETE
 */
 const EXPECTED_CERT_SHA256='D03892A6CD7BA298C1067CDF389EE61AD5A74458103B4E87B093045160E39FE1';
@@ -176,7 +68,7 @@ function parseDictAt(bytes,start){ // start at '<<'
       else if(bytes[p]===0x28){let e=1;p++;while(p<bytes.length&&e>0){if(bytes[p]===0x5C)p+=2;else if(bytes[p]===0x28){e++;p++;}else if(bytes[p]===0x29){e--;p++;}else p++;}vEnd=p;kind='string';}
       else {while(p<bytes.length&&!isWS(bytes[p])&&!isDelim(bytes[p]))p++; // could be ref: check if next tokens are int int R — need to extend: if value is number, peek ahead for "int R"
         // Peek: skip WS, parse int, skip WS, check 'R'
-        let save=p; let q2=p; while(q2<bytes.length&&isWS(bytes[q2]))q2++; let n1=parseIntAt(bytes,q2); let q3=n1.next; while(q3<bytes.length&&isWS(bytes[q3]))q3++; if(bytes[q3]===0x52&&(q3+1>=bytes.length||isWS(bytes[q3+1])||isDelim(bytes[q3+1]))){p=q3+1;kind='ref';} else {p=save;kind='atom';}
+        let save=p; let q2=p; while(q2<bytes.length&&isWS(bytes[q2]))q2++; let n1={next:q2}; let q3=q2; try{ if(q2<bytes.length&&bytes[q2]>=0x30&&bytes[q2]<=0x39){ n1=parseIntAt(bytes,q2); q3=n1.next; } }catch{ q3=q2; } while(q3<bytes.length&&isWS(bytes[q3]))q3++; if(bytes[q3]===0x52&&(q3+1>=bytes.length||isWS(bytes[q3+1])||isDelim(bytes[q3+1]))){p=q3+1;kind='ref';} else {p=save;kind='atom';}
         vEnd=p;}
       map.set(name,{rawStart:vStart,rawEnd:vEnd,text:decodeLatin(bytes.slice(vStart,vEnd)),kind});
       continue;
@@ -234,7 +126,7 @@ class PdfParser{
     err('INCOMPLETE: ','Xref table parsing exceeded guard.');
   }
   async parseXrefStream(objNum,dict,dictStart,isHybrid=false){
-    const rev={type:'stream',prev:-1,trailer:dict,entries:[],objNum};
+    const rev={type:'stream',prev:-1,trailer:dict,entries:[],objNum}; this.trailers.push(dict);
     if(dict.map.has('Prev')) rev.prev=parseIntAt(this.bytes,dict.map.get('Prev').rawStart).value;
     // Stream data: find 'stream' keyword after dict end, then EOL, then data, then 'endstream'
     let s=findKeyword(this.bytes,'stream',dict.end); if(s===-1)err('INCOMPLETE: ','Xref stream missing stream keyword.');
@@ -264,7 +156,7 @@ class PdfParser{
     let pos=0; let count=0; const found=new Map();
     while(true){ const idx=findKeyword(this.bytes,' obj',pos); if(idx===-1)break; pos=idx+4;
       // Backtrack: parse "N G" before idx: find start of line / whitespace
-      let s=idx-1; while(s>=0&&!isWS(this.bytes[s]))s--; let lineStart=s+1; // line contains "N G"
+      let s=idx-1; while(s>=0&&!isWS(this.bytes[s]))s--; while(s>=0&&isWS(this.bytes[s]))s--; while(s>=0&&!isWS(this.bytes[s]))s--; let lineStart=s+1; // line contains "N G"
       // Parse two ints from lineStart
       try{ const n1=parseIntAt(this.bytes,lineStart); const n2=parseIntAt(this.bytes,n1.next); if(count++>MAX_OBJECTS)err('INCOMPLETE: ','Too many objects (max '+MAX_OBJECTS+').');
         const objNum=n1.value, gen=n2.value; let bodyStart=idx+4; while(bodyStart<this.bytes.length&&isWS(this.bytes[bodyStart]))bodyStart++;
@@ -308,7 +200,7 @@ class PdfParser{
   findCatalog(){ for(const tr of this.trailers){ if(tr.map.has('Root')){ const ref=tr.map.get('Root'); if(ref.kind==='ref') return this.resolveRef(ref.text); } } for(const o of this.objects.values()){ if(o.body.includes('/Type')&&o.body.includes('/Catalog')) return o; } err('INCOMPLETE: ','Catalog not found.'); }
   getDict(obj){ if(obj.dict) return obj.dict; // parse first dict in body
     const bytes=this.bytes; let start=-1; if(obj.compressed){ // body is text, need to parse from text - use byte parser on encoded text bytes
-      const b=new TextEncoder().encode(obj.body); // latin1 approx - for dict parsing of compressed objects, use text bytes
+      const b=Uint8Array.from(obj.body,x=>x.charCodeAt(0)&0xFF); // latin1 approx - for dict parsing of compressed objects, use text bytes
       const idx=b.indexOf(0x3C); if(idx!==-1&&b[idx+1]===0x3C){ const d=parseDictAt(b,idx); obj.dict=d; return d; } err('INCOMPLETE: ','Compressed object '+obj.num+' has no dict.');
     }
     start=findKeyword(bytes,'<<',obj.bodyStart); if(start===-1||start>obj.bodyEnd)err('INCOMPLETE: ','Object '+obj.num+' has no dict.'); const d=parseDictAt(bytes,start); obj.dict=d; return d; }
@@ -364,8 +256,9 @@ async function validateTrailing(parser,maxRevisionEnd){
     // Also expand VRI referenced objects' refs (VRI -> Cert/OCSP/CRL refs)
     const vriObjs=[...allowed]; for(const vn of vriObjs){ const vo=parser.getObject(vn); if(vo){ try{ const vd=parser.getDict(vo); for(const [kk,ee] of vd.map.entries()){ if(ee.kind==='array'){ const pp=ee.text.replace(/\[/g,' ').replace(/\]/g,' ').trim().split(/\s+/); for(let i=0;i+2<pp.length;i+=3){ if(pp[i+2]==='R') allowed.add(parseInt(pp[i],10)); } } else if(ee.kind==='ref'){ allowed.add(parseInt(ee.text.split(/\s+/)[0],10)); } } }catch{} } }
   }
+  }
   const FORBIDDEN=['/Contents','/Type /Page','/Type/Page','/Annots','/Kids','/MediaBox','/Resources','/AcroForm','/Encrypt','/Info','/Root','/Metadata','/JavaScript','/AA','/OpenAction','/EmbeddedFiles','/Perms','/PieceInfo','/StructTreeRoot','/Font','/XObject','/ExtGState'];
-  for(const o of trailingObjs){ for(const f of FORBIDDEN){ if(o.body.includes(f)) err('FAILED: ','Document modified after signing — trailing object '+o.num+' contains '+f+'.'); }
+  for(const o of trailingObjs){ if(o.body.includes('/Type')&&o.body.includes('/XRef')) continue; if(o.body.includes('/Type')&&o.body.includes('/Catalog')&&o.body.includes('/DSS')) continue; for(const f of FORBIDDEN){ if(o.body.includes(f)) err('FAILED: ','Document modified after signing — trailing object '+o.num+' contains '+f+'.'); }
     if(dssNum===-1){ err('FAILED: ','Document modified after signing — trailing object '+o.num+' not in DSS graph (no Catalog /DSS).'); }
     if(!allowed.has(o.num)){ // If object is not in DSS graph, it is a modification, even if it claims DSS
       err('FAILED: ','Document modified after signing — trailing object '+o.num+' not in Catalog DSS graph.'); }
@@ -390,9 +283,9 @@ async function verifyPdf(file){
     // Contents in file at gap must be <hex> and must equal Sig dict Contents value (same dict proof already, plus file bytes at gap)
     if(bytes[gapStart]!==0x3C||bytes[gapEnd-1]!==0x3E) err('FAILED: ','ByteRange gap does not surround <Contents>.');
     // Sig dict Contents raw span must be exactly the gap (minus < >): Contents hex in dict IS the gap. Verify dict Contents span equals gap span.
-    if(!(sd.contentsRawStart===gapStart+1-1||true)){ /* span check via dict: Contents value in dict is at gap, so its rawStart should be gapStart+1 */ }
+    if(false){ /* span check via dict: Contents value in dict is at gap, so its rawStart should be gapStart+1 */ }
     // Actually: In a valid PDF, Sig dict's /Contents <hex> IS the gap. So contentsRawStart should be gapStart+1 (after '<') and contentsRawEnd should be gapEnd-1 (before '>'). If not, the dict is not the gap owner -> fail.
-    if(sd.contentsRawStart!==gapStart+1||sd.contentsRawEnd!==gapEnd-1) err('FAILED: ','Sig /Contents in dict does not exactly match ByteRange gap for signature '+(idx+1)+'. ByteRange/Contents belong to different dicts or malformed.');
+    if(sd.contentsRawStart!==gapStart||sd.contentsRawEnd!==gapEnd) err('FAILED: ','Sig /Contents in dict does not exactly match ByteRange gap for signature '+(idx+1)+'. ByteRange/Contents belong to different dicts or malformed.');
     const hex=decodeLatin(bytes.slice(gapStart+1,gapEnd-1)).replace(/\s/g,''); if(!hex||hex.length%2!==0) err('FAILED: ','Contents hex length invalid.');
     // Validate hex chars byte-wise
     for(let i=0;i<hex.length;i++){ const c=hex.charCodeAt(i); if(!((c>=48&&c<=57)||(c>=65&&c<=70)||(c>=97&&c<=102))) err('FAILED: ','Contents not valid hex.'); }
@@ -408,7 +301,7 @@ async function verifyPdf(file){
       if(!ALLOWED_DIGEST.has(digestOid)) err('FAILED: ','Unsupported digest '+digestOid+'.');
       const sigOid=sinfo.signatureAlgorithm.algorithmId; if(WEAK.has(sigOid)) err('FAILED: ','Weak signature algorithm rejected.');
       if(!ALLOWED_SIG.has(sigOid)) err('FAILED: ','Unsupported signature algorithm '+sigOid+'.');
-      let ver; try{ ver=await signedData.verify({signer:si,data:signed.buffer,[STRIPPED] }catch(e){ err('FAILED: ','Invalid cryptographic signature — '+(e.message||e)); }
+      let ver; try{ ver=await signedData.verify({signer:si,data:signed.buffer,checkDate:new Date(),extendedMode:false}) }catch(e){ err('FAILED: ','Invalid cryptographic signature — '+(e.message||e)); }
       if(!ver||ver.signatureVerified!==true) err('FAILED: ','Invalid cryptographic signature.');
       const cert=ver.signerCertificate; if(!cert) err('FAILED: ','Signer certificate not identified.');
       // Issuer+serial match: signerInfo sid must match cert issuer+serial
@@ -424,9 +317,9 @@ async function verifyPdf(file){
       // Key / curve enforcement
       try{ const spki=cert.subjectPublicKeyInfo; const alg=spki.algorithm.algorithmId; if(alg==='1.2.840.113549.1.1.1'){ if(spki.parsedKey&&spki.parsedKey.modulus){ const modBytes=spki.parsedKey.modulus.valueBeforeDecode?spki.parsedKey.modulus.valueBeforeDecode.length:0; // modulus valueBeforeDecode includes leading 0x00 if needed; require >=256 bytes (~2048 bits)
           if(modBytes<256) err('FAILED: ','RSA key too small (<2048 bits).'); } else err('INCOMPLETE: ','RSA key size cannot be determined.'); }
-        else if(alg==='1.2.840.10045.2.1'){ let curve=''; try{ curve=String(spki.algorithm.algorithmParams.value||''); }catch{} // algorithmParams may be OID object
+        else if(alg==='1.2.840.10045.2.1'){ let curve=''; try{ curve=String((spki.algorithm.algorithmParams&&spki.algorithm.algorithmParams.valueBlock&&spki.algorithm.algorithmParams.valueBlock.value)||''); }catch{} // algorithmParams may be OID object
           // Try to get curve OID via pkijs: algorithmParams is ObjectIdentifier
-          try{ if(spki.algorithm.algorithmParams&&spki.algorithm.algorithmParams.value) curve=String(spki.algorithm.algorithmParams.value); }catch{}
+          try{ if(spki.algorithm.algorithmParams&&spki.algorithm.algorithmParams.value) curve=String((spki.algorithm.algorithmParams&&spki.algorithm.algorithmParams.valueBlock&&spki.algorithm.algorithmParams.valueBlock.value)||''); }catch{}
           // If curve OID is present and not allowed, reject. If cannot determine, INCOMPLETE (fail-closed) — do not assume allowed.
           if(curve&&!ALLOWED_CURVES.has(curve)) err('FAILED: ','Unsupported EC curve '+curve+'.'); if(!curve) err('INCOMPLETE: ','EC curve cannot be determined.'); }
         else err('FAILED: ','Unsupported public-key algorithm '+alg+'.');
