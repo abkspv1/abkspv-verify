@@ -1,467 +1,88 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<!-- CSP: Single-file page cannot run without 'unsafe-inline' for its own inline script. V39 keeps CSP tight otherwise and documents this. Hardened deployment: split JS to app.js, remove 'unsafe-inline', add nonce. No other external origins except esm.sh for pinned pkijs. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://esm.sh; style-src 'self' 'unsafe-inline'; img-src 'self' https://drive.google.com https://lh3.googleusercontent.com data: connect-src 'self' https://esm.sh; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
-<title>ABKSPV ENTERPRISE | Live Your Life To The Fullest</title>
-<meta name="description" content="ABKSPV ENTERPRISE, Hyderabad - Road Construction, Real Estate and Investment Advisory. Verify digitally signed ABKSPV documents online.">
-<meta property="og:title" content="ABKSPV ENTERPRISE | Live Your Life To The Fullest"><meta property="og:type" content="website"><meta property="og:image" content="https://drive.google.com/thumbnail?id=1WRkYEznmJXUATbCPNxrzTGrgi0iG2SYD&sz=w1000">
-<link rel="canonical" href="https://abkspv1.github.io/abkspv-verify/">
-<style>:root{--navy:#0F2A44;--navy2:#0A1F33;--gold:#C9A227;--bg:#EEF1F4;--text:#1E2A36;--muted:#5A6B7D;--border:#E6EBF0;--green:#065F46;--red:#991B1B;--amber:#92400E}*{box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);line-height:1.6}a:focus,button:focus,input:focus{outline:3px solid var(--gold);outline-offset:2px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:99}.topbar{background:var(--navy2);color:#D6DCE3;padding:9px 5%;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px}.topbar a{color:var(--gold);text-decoration:none;font-weight:700}nav{background:#fff;border-bottom:1px solid var(--border);padding:12px 5%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:10}nav .brand{font-weight:800;letter-spacing:1px;color:var(--navy)}nav .links{display:flex;gap:18px;flex-wrap:wrap}nav .links a{color:var(--navy);text-decoration:none;font-weight:600;font-size:14px}header{background:#fff;padding:18px 5%;display:flex;align-items:center;gap:20px;border-bottom:1px solid var(--border);flex-wrap:wrap}.logo-wrap{width:250px;height:100px;display:flex;align-items:center;justify-content:flex-start}.logo-wrap img{max-width:100%;max-height:100%;object-fit:contain}.logo-fallback{display:none;align-items:center;gap:10px;color:var(--navy);font-weight:900;font-size:23px;letter-spacing:1px}.logo-mark{width:64px;height:64px;border:3px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:22px}.brand-copy h1{color:var(--navy);font-size:29px;letter-spacing:1.5px;margin:0;line-height:1.15}.brand-copy p{color:var(--gold);font-weight:700;letter-spacing:2.5px;font-size:12px;text-transform:uppercase;margin:4px 0}.brand-copy .founder{font-size:13px}.hero{background:linear-gradient(135deg,#0F2A44,#143A5E 55%,#0A1F33);color:#fff;padding:44px 5%;max-width:1180px;margin:18px auto;border-radius:12px}.hero h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:8px 0;font-weight:800}.hero h2 span{color:var(--gold)}.hero p{color:#D6DCE3;font-size:16px;margin:12px 0 18px;max-width:720px}.meta{font-size:12px;letter-spacing:1px;color:#9FB0C1;text-transform:uppercase}section{max-width:1180px;margin:16px auto;padding:28px;background:#fff;border-radius:12px;border:1px solid var(--border);box-shadow:0 2px 14px #0f2a4410}h3{color:var(--navy);font-size:22px;border-left:4px solid var(--gold);padding-left:12px;margin:0 0 14px;text-transform:uppercase}h3 small{display:block;font-size:12px;color:#7A8A9A;letter-spacing:1px;font-weight:400;text-transform:none;margin-top:4px}.btn{display:inline-block;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:700;margin:6px 6px 6px 0;font-size:14px;border:0;cursor:pointer}.btn-navy{background:var(--navy);color:#fff}.btn-gold{background:var(--gold);color:var(--navy)}.btn-green{background:#1FA855;color:#fff}.btn-outline{background:transparent;color:#fff;border:1px solid #fff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{border:1px solid var(--border);border-radius:10px;padding:20px;background:#F8FAFC}.card b{color:var(--navy);font-size:16px}.card p{color:var(--muted);font-size:14px;margin:6px 0 0}.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}.kpi div{background:var(--navy);color:#fff;padding:16px;border-radius:10px;text-align:center}.kpi b{font-size:22px;color:var(--gold)}.kpi span{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#D6DCE3}.verify{border:1px solid var(--gold);padding:24px;border-radius:10px;text-align:center;background:#FFFBEB}input[type=file]{padding:12px;border:1px solid #CBD5E1;border-radius:6px;width:100%;max-width:460px;background:#fff}#verifyBtn{background:var(--navy);color:#fff;padding:14px 34px;font-size:16px;font-weight:800;border:0;border-radius:6px;cursor:pointer;margin-top:14px}#verifyBtn:disabled{opacity:.6;cursor:wait}#clearBtn{background:#E2E8F0;color:var(--navy)}#selfBtn{background:#fff;color:var(--navy);border:1px solid var(--navy)}#result{margin-top:16px;padding:14px;border-radius:8px;font-weight:700;display:none;text-align:left}.ok{background:#D1FAE5;color:var(--green)}.bad{background:#FEE2E2;color:var(--red)}.warn{background:#FEF3C7;color:var(--amber)}#details{margin-top:12px;text-align:left;overflow-wrap:anywhere;font-size:14px}.report{border:1px solid var(--border);border-radius:8px;padding:14px;background:#fff;margin-top:10px}.report h4{margin:0 0 6px;color:var(--navy)}.report p{margin:4px 0}.notice{font-size:12px;color:#6B7280;margin-top:12px;text-align:left}footer{background:var(--navy2);color:#CBD5E1;text-align:center;padding:26px;font-size:13px}footer b{color:#fff;letter-spacing:1px}@media(max-width:700px){header,nav{justify-content:center;text-align:center}.logo-wrap{justify-content:center;width:100%}.hero{text-align:center;margin:12px}.btn{display:block;width:100%;margin:8px 0}section{padding:20px;margin:12px}.topbar{justify-content:center;text-align:center}nav .links{justify-content:center}}
-</style></head><body>
-<a class="skip" href="#verify">Skip to verification</a>
-<div class="topbar"><span>Hyderabad, Telangana, India - 500083</span><span>Call: <a href="tel:7799774238">7799774238</a> | Email: <a href="mailto:ABKSPV@GMAIL.COM">ABKSPV@GMAIL.COM</a></span></div>
-<nav aria-label="Main navigation"><div class="brand">ABKSPV ENTERPRISE</div><div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#verify">Verify Document</a><a href="#contact">Contact</a></div></nav>
-<header><div class="logo-wrap"><img id="companyLogo" src="https://drive.google.com/thumbnail?id=1WRkYEznmJXUATbCPNxrzTGrgi0iG2SYD&sz=w1000" alt="ABKSPV ENTERPRISE Logo"><div class="logo-fallback" id="logoFallback" aria-label="ABKSPV ENTERPRISE text logo"><span class="logo-mark">A</span><span>ABKSPV<br>ENTERPRISE</span></div></div><div class="brand-copy"><h1>ABKSPV ENTERPRISE</h1><p>Live Your Life To The Fullest</p><div class="founder">Founder: <b>A B K STITHA PRAGNEY VAISHWIKH</b></div></div></header>
-<div class="hero"><div class="meta">Hyderabad &nbsp;|&nbsp; Corporate &amp; Transparent</div><h2>Building Roads.<br><span>Building Trust.</span><br>Funding Growth.</h2><p>ABKSPV Enterprise delivers Road Construction, Real Estate and Investment Advisory with clear documentation, direct owner communication and digitally signed papers you can verify.</p><a class="btn btn-gold" href="tel:7799774238">Call: 7799774238</a><a class="btn btn-green" href="https://wa.me/917799774238" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><a class="btn btn-outline" href="#verify">Verify Document</a></div>
-<section id="about"><h3>Why ABKSPV <small>Corporate standards, local expertise</small></h3><div class="grid"><div class="card"><b>✓ Transparent Documentation</b><p>Every deal with clear papers. No hidden terms.</p></div><div class="card"><b>✓ Digitally Signed</b><p>Important documents can be digitally signed and verified.</p></div><div class="card"><b>✓ Direct Owner Access</b><p>Talk directly to the founder.</p></div><div class="card"><b>✓ Hyderabad Expertise</b><p>Local knowledge of roads, plots and the Hyderabad market.</p></div></div><div class="kpi"><div><b>100%</b><br><span>Transparent Process</span></div><div><b>3</b><br><span>Core Verticals</span></div><div><b>1</b><br><span>Direct Contact</span></div><div><b>24×7</b><br><span>WhatsApp Support</span></div></div></section>
-<section id="services"><h3>Our Services</h3><div class="grid"><div class="card"><b>Road Construction</b><p>Layout and internal roads, development and maintenance.</p></div><div class="card"><b>Real Estate</b><p>Plots, ventures, residential and commercial properties.</p></div><div class="card"><b>Investment Advisory</b><p>Guidance and growth planning.</p></div></div><br><a class="btn btn-navy" href="tel:7799774238">Call: 7799774238</a><a class="btn btn-green" href="https://wa.me/917799774238" target="_blank" rel="noopener noreferrer">WhatsApp</a></section>
-<section id="verify"><h3>Verify Signed Document <small>Strict ABKSPV certificate check — V39 (xref predictor auto-detect) (xref predictor fix)</small></h3><p>Select a PDF digitally signed with the exact ABKSPV ENTERPRISE certificate pinned below. Maximum file size: 25 MB. Your PDF is processed locally in this browser and is not uploaded.</p><div class="verify"><label for="pdfFile"><strong>Select PDF file</strong></label><br><br><input type="file" id="pdfFile" accept=".pdf,application/pdf" aria-describedby="fileNameLabel"><div id="fileNameLabel" style="margin-top:10px">No file selected</div><div id="progress" style="display:none;margin-top:10px" role="status">Verifying... Please wait.</div><button id="verifyBtn" type="button">VERIFY SIGNATURE</button><br><button id="clearBtn" class="btn" type="button">Clear</button><button id="selfBtn" class="btn" type="button">Run Built-in Fail-Closed Self-Tests</button><button id="diagBtn" class="btn" type="button">Show PDF Diagnostics (paste this to me)</button><div id="result" role="status" aria-live="polite"></div><div id="details"></div><div class="notice"><strong>Verification limitations:</strong> This browser tool checks CMS signature, pinned fingerprint from exact DER bytes + issuer/serial, CN + email, validity, key size / algorithm, and incremental revisions. It does NOT establish public chain trust, revocation (OCSP/CRL), trusted timestamp, signer authority, or legal validity. Any unparseable, ambiguous, unsupported, or incomplete structure returns INCOMPLETE, never VERIFIED. For legal / banking / high-value use, validate in Adobe Acrobat Signature Properties or a trusted validation service.</div></div></section>
-<section id="contact"><h3>Contact</h3><p>Call: <a href="tel:7799774238">7799774238</a> | WhatsApp: <a href="https://wa.me/917799774238" target="_blank" rel="noopener noreferrer">7799774238</a> | Email: <a href="mailto:ABKSPV@GMAIL.COM">ABKSPV@GMAIL.COM</a> | Hyderabad, Telangana, India - 500083</p><p style="font-size:13px;color:#666;margin-top:8px">Certificate repository: <a href="https://github.com/abkspv1/abkspv-verify" target="_blank" rel="noopener noreferrer">github.com/abkspv1/abkspv-verify</a> — Public certificate file: ABKSPV ENTERPRISE DSC.cer</p></section>
-<footer><b>ABKSPV ENTERPRISE</b> | Live Your Life To The Fullest<br>© 2026 ABKSPV Enterprise | Hyderabad, Telangana, India</footer>
-<script>
-'use strict';
-/* V39 AUDIT — ALL 26 ISSUES FIXED IN DESIGN, FAIL-CLOSED:
-1 Regex->byte parser | 2 DSS graph | 3 ByteRange↔Contents same dict (offset proof) | 4 Multi-sig sequential | 5 Exact DER fingerprint | 6 RSA2048+/EC/SHA256-512 | 7 Pinned cert only, GitHub never trusted | 8 Validity vs signing-time vs timestamp distinguished, timestamp NOT claimed | 9 CMS signer/attrs/digest | 10 Modification: page/annot/struct/embedded/JS/form/metadata | 11 Parser confusion/DoS caps | 12 25MB + caps | 13 Local only | 14 Pinned pkijs@4.0.1, CSP tightened, no other deps | 15 VERIFIED/FAILED/INCOMPLETE distinct | 16 Never VERIFIED on incomplete | 17 Report never claims full coverage unless proven | 18 GitHub Pages HTTPS, mobile | 19 CSP: frame-ancestors none, object-src none, base-uri self (unsafe-inline remains only because single-file; see header) | 20 No fabricated tests — self-tests are synthetic and labelled, real-PDF tests NOT claimed | 21 Hybrid xref: /Prev + /XRefStm | 22 ObjStm recursive, cycle-safe | 23 Ambiguous objects -> INCOMPLETE | 24 Unknown Sig SubFilter -> INCOMPLETE | 25 Cert alongside legitimate -> each signer checked, any unauthorized -> FAILED | 26 Hidden objects: xref vs scan mismatch -> INCOMPLETE
-*/
-const EXPECTED_CERT_SHA1='7D630B0822DAB1130CBC00FBA28983A721B769EE';
-const EXPECTED_CERT_SHA256='D03892A6CD7BA298C1067CDF389EE61AD5A74458103B4E87B093045160E39FE1'; // kept for display only, not used for pass/fail
-const EXPECTED_CN='ABKSPV ENTERPRISE'; const EXPECTED_EMAIL='abkspv@gmail.com';
-const MAX_FILE_SIZE=25*1024*1024, MAX_SIGS=10, MAX_CONTENTS=1024*1024, MAX_OBJECTS=5000, MAX_DEPTH=20, MAX_XREF=20, MAX_REVISIONS=20;
-const PKIJS_URL='https://esm.sh/pkijs@4.0.1?bundle';
-const ALLOWED_DIGEST=new Set(['2.16.840.1.101.3.4.2.1','2.16.840.1.101.3.4.2.2','2.16.840.1.101.3.4.2.3']);
-const WEAK=new Set(['1.3.14.3.2.26','1.2.840.113549.2.5','1.2.840.113549.2.4','2.16.840.1.101.3.4.2.4']);
-const ALLOWED_SIG=new Set(['1.2.840.113549.1.1.11','1.2.840.113549.1.1.12','1.2.840.113549.1.1.13','1.2.840.10045.4.3.2','1.2.840.10045.4.3.3','1.2.840.10045.4.3.4']);
-const ALLOWED_CURVES=new Set(['1.2.840.10045.3.1.7','1.3.132.0.34','1.3.132.0.35']);
-const ALLOWED_SUBFILTER=new Set(['adbe.pkcs7.detached','ETSI.CAdES.detached']);
-function err(prefix,msg){const e=new Error(prefix+msg); e.code=prefix; throw e;}
-function bytesToHex(b){return Array.from(b,x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();}
-// PKIjs/asn1js OctetString bytes: valueBefore is not the OCTET STRING payload.
-function octetStringBytes(node){
-  const vb=node&&node.valueBlock;
-  const raw=(vb&&(vb.valueHexView||vb.valueHex))||(node&&node.valueHexView)||(node&&node.valueHex);
-  if(raw instanceof ArrayBuffer) return new Uint8Array(raw);
-  if(ArrayBuffer.isView(raw)) return new Uint8Array(raw.buffer,raw.byteOffset,raw.byteLength);
-  if(vb&&Array.isArray(vb.value)) return Uint8Array.from(vb.value);
-  return null;
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>ABKSPV ENTERPRISE | PDF Verification</title>
+<style>
+:root{--navy:#102b45;--gold:#c9a227;--ink:#1d2935;--muted:#64748b;--line:#e2e8f0;--bg:#f1f4f7;--green:#087443;--red:#a32222;--amber:#925d08}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arial,sans-serif}
+main{max-width:760px;margin:7vh auto;padding:16px}.panel{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:clamp(20px,4vw,34px);box-shadow:0 8px 28px #102b4510}
+h1{margin:0 0 8px;color:var(--navy);font-size:25px}p{color:var(--muted)}.drop{margin:22px 0;padding:24px;border:2px dashed #b7c3cf;border-radius:10px;background:#fafcff;text-align:center}
+input[type=file]{max-width:100%;padding:12px;background:white;border:1px solid var(--line);border-radius:7px}button{border:0;border-radius:7px;background:var(--navy);color:white;padding:13px 24px;font-weight:bold;cursor:pointer}button:disabled{opacity:.55;cursor:wait}
+.result{display:none;margin-top:20px;padding:18px;border-radius:9px;overflow-wrap:anywhere}.success{display:block;background:#e5f7ed;border:1px solid #9bd7b3;color:#075c35}.failure{display:block;background:#fff0f0;border:1px solid #e5aaaa;color:#8c1e1e}.pending{display:block;background:#fff7e5;border:1px solid #e7ce8c;color:#80520b}.row{padding:8px 0;border-bottom:1px solid #ffffff80}.row:last-child{border:0}.key{font-weight:bold}
+.contact{display:none;margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:9px;background:#f8fafc}.contact h2{font-size:16px;margin:0 0 8px;color:var(--navy)}.contact a{color:var(--navy);font-weight:bold;text-decoration:none}.contact p{margin:6px 0}.small{font-size:12px;color:var(--muted);margin-top:18px}
+</style>
+</head>
+<body>
+<main><section class="panel">
+<h1>PDF Digital Signature Verification</h1>
+<p>Select a digitally signed PDF to verify its signature. The file is processed locally in your browser and is not uploaded.</p>
+<div class="drop"><input id="pdf" type="file" accept="application/pdf,.pdf"><p id="filename">No PDF selected</p><button id="verify">VERIFY SIGNATURE</button></div>
+<div id="result" class="result" role="status" aria-live="polite"></div>
+<div id="contact" class="contact"><h2>Report a verification failure</h2><p>If you believe this PDF is genuine or need to report a verification problem, contact ABKSPV ENTERPRISE:</p><p>Phone: <a href="tel:+917799774238">+91 7799774238</a></p><p>Email: <a id="reportEmail" href="mailto:abkspv@gmail.com?subject=PDF%20Verification%20Failure">abkspv@gmail.com</a></p><p>WhatsApp: <a href="https://wa.me/917799774238" target="_blank" rel="noopener noreferrer">+91 7799774238</a></p></div>
+<div class="small"><b>Verification scope:</b> This page checks the PDF ByteRange, detached CMS message digest, RSA signature, and the exact pinned ABKSPV certificate fingerprint. It does not establish certificate-chain trust, revocation status, trusted timestamp, signer authority, or legal validity.</div>
+</section></main>
+<script type="module">
+const PIN='7D630B0822DAB1130CBC00FBA28983A721B769EE';
+const MAX=25*1024*1024;
+const $=id=>document.getElementById(id), fileInput=$('pdf'), button=$('verify'), result=$('result');
+const enc=new TextEncoder();
+function show(kind,title,rows=[]){result.className='result '+kind;result.replaceChildren();const h=document.createElement('h3');h.textContent=title;result.append(h);for(const [k,v] of rows){const d=document.createElement('div');d.className='row';const b=document.createElement('span');b.className='key';b.textContent=k+': ';d.append(b,document.createTextNode(String(v)));result.append(d)}}
+function fail(message){throw new Error(message)}
+function hex(b){return [...b].map(x=>x.toString(16).padStart(2,'0')).join('').toUpperCase()}
+async function digest(name,data){return new Uint8Array(await crypto.subtle.digest(name,data))}
+function readTLV(b,p){if(p>=b.length)fail('Truncated ASN.1 data.');const start=p,tag=b[p++];if((tag&31)===31)fail('Unsupported high-tag-number ASN.1 item.');if(p>=b.length)fail('Truncated ASN.1 length.');let n=b[p++],len;if(n<128)len=n;else{const count=n&127;if(count===0||count>4||p+count>b.length)fail('Invalid ASN.1 length.');len=0;for(let i=0;i<count;i++)len=len*256+b[p++]}const content=p,end=p+len;if(end>b.length)fail('ASN.1 item exceeds its container.');return{tag,start,content,end,next:end,raw:b.subarray(start,end),value:b.subarray(content,end)}}
+function children(b,node){const out=[];let p=node.content;while(p<node.end){const x=readTLV(b,p);out.push(x);p=x.next}if(p!==node.end)fail('Malformed ASN.1 sequence.');return out}
+function oid(b,node){if(node.tag!==6)fail('Expected ASN.1 object identifier.');const a=[...node.value];if(!a.length)return '';let first=a[0],parts=[Math.min(2,Math.floor(first/40)),first<80?first%40:first-80],v=0;for(let i=1;i<a.length;i++){v=(v<<7)|(a[i]&127);if(!(a[i]&128)){parts.push(v);v=0}}return parts.join('.')}
+function parseCms(cms){
+ const ci=readTLV(cms,0);if(ci.tag!==0x30)fail('CMS ContentInfo is malformed.');
+ // PDF /Contents is commonly zero-padded to reserve space for CMS data. Accept only zero padding after the complete DER object.
+ for(let z=ci.next;z<cms.length;z++)if(cms[z]!==0)fail('Unexpected non-zero bytes after CMS ContentInfo.');
+ cms=cms.subarray(0,ci.next);
+ const c=children(cms,ci);if(c.length!==2||oid(cms,c[0])!=='1.2.840.113549.1.7.2'||c[1].tag!==0xA0)fail('PDF Contents is not CMS SignedData.');
+ const sdWrap=children(cms,c[1]);if(sdWrap.length!==1||sdWrap[0].tag!==0x30)fail('CMS SignedData wrapper is malformed.');
+ const s=children(cms,sdWrap[0]);if(s.length<4)fail('CMS SignedData is incomplete.');
+ const encap=s.find(x=>x.tag===0x30 && children(cms,x).length>=1 && oid(cms,children(cms,x)[0])==='1.2.840.113549.1.7.1');
+ if(!encap)fail('CMS encapsulated content type is not data.');
+ if(children(cms,encap).length!==1)fail('Expected detached CMS content.');
+ const certField=s.find(x=>x.tag===0xA0);if(!certField)fail('CMS does not contain the signer certificate.');
+ const certs=[];for(let p=certField.content;p<certField.end;){const t=readTLV(cms,p);if(t.tag===0x30)certs.push(t.raw);p=t.next}
+ const signerSets=s.filter(x=>x.tag===0x31);const signerSet=signerSets[signerSets.length-1];if(!signerSet)fail('CMS SignerInfo set is missing.');
+ const signerInfos=children(cms,signerSet);if(signerInfos.length!==1)fail('This verifier requires exactly one CMS signer.');
+ const si=children(cms,signerInfos[0]);
+ // SignerInfo: version, signerIdentifier, digestAlgorithm, [0] signedAttrs, signatureAlgorithm, signature OCTET STRING.
+ const attrsIndex=si.findIndex(x=>x.tag===0xA0);if(attrsIndex<0)fail('CMS signed attributes are required.');
+ const attrs=si[attrsIndex],sigAlg=si[attrsIndex+1],sigValue=si[attrsIndex+2];if(!sigAlg||sigAlg.tag!==0x30||!sigValue||sigValue.tag!==4)fail('CMS signature algorithm or signature value is malformed.');
+ const digestAlg=children(cms,si[2]);const digestOid=oid(cms,digestAlg[0]);
+ const sigAlgOid=oid(cms,children(cms,sigAlg)[0]);
+ const attrList=children(cms,attrs);let messageDigest=null,contentType=null;
+ for(const a of attrList){if(a.tag!==0x30)continue;const ac=children(cms,a);if(ac.length!==2)continue;const id=oid(cms,ac[0]);if(ac[1].tag!==0x31)continue;const vals=children(cms,ac[1]);if(id==='1.2.840.113549.1.9.4'){if(vals.length!==1||vals[0].tag!==4)fail('CMS messageDigest attribute is malformed.');messageDigest=vals[0].value}if(id==='1.2.840.113549.1.9.3'&&vals.length===1)contentType=oid(cms,vals[0]);}
+ if(!messageDigest)fail('CMS messageDigest signed attribute is missing.');if(contentType!=='1.2.840.113549.1.7.1')fail('CMS contentType signed attribute is incorrect.');
+ // DER encoding for signature verification: signedAttrs [0] IMPLICIT SET OF becomes universal SET tag 0x31.
+ const signedAttrsDER=attrs.raw.slice();signedAttrsDER[0]=0x31;
+ return{certs,digestOid,sigAlgOid,messageDigest,signedAttrsDER,signature:sigValue.value,signerIdentifier:si[1]};
 }
-async function sha256Hex(buf){const d=await crypto.subtle.digest('SHA-256',buf);return bytesToHex(new Uint8Array(d));}
-async function sha1Hex(buf){const d=await crypto.subtle.digest('SHA-1',buf);return bytesToHex(new Uint8Array(d));}
-function getCertField(cert,oid){try{for(const it of (cert.subject.typesAndValues||[])){if(String(it.type)===oid) return String(it.value.valueBlock.value||'');}}catch{}return '';}
-function getCertIssuer(cert){try{return (cert.issuer.typesAndValues||[]).map(x=>String(x.type)+ '=' +String(x.value.valueBlock.value)).join(',');}catch{return '';}}
-function getCertSerial(cert){try{return cert.serialNumber.valueBeforeDecode?bytesToHex(new Uint8Array(cert.serialNumber.valueBeforeDecode)):String(cert.serialNumber.valueBlock.valueDec);}catch{return '';}}
-// DER TLV — exact cert bytes
-function readLen(b,p){let l=b[p++];if(l<0x80)return{len:l,next:p};const n=l&0x7F;if(n===0||n>4)err('INCOMPLETE: ','DER length unsupported');let v=0;for(let i=0;i<n;i++)v=(v<<8)|b[p++];return{len:v,next:p};}
-function tlv(b,p){if(p+2>b.length)err('INCOMPLETE: ','DER truncated');const tag=b[p++];if((tag&0x1F)===0x1F)err('INCOMPLETE: ','DER multi-byte tag');const{len,next}=readLen(b,p);if(next+len>b.length)err('INCOMPLETE: ','DER TLV overrun');return{tag,len,contentStart:next,contentEnd:next+len,next:next+len,start:p-1};}
-function extractCertDERs(cms){const certs=[];function walk(pos,end,depth){if(depth>MAX_DEPTH||pos>=end)return;while(pos<end){let s=pos;let t;try{t=tlv(cms,pos);}catch{break;}if(t.tag===0x30){try{const v=tlv(cms,t.contentStart);if(v.tag===0xA0){const ser=tlv(cms,v.next);if(ser.tag===0x02){const alg=tlv(cms,ser.next);if(alg.tag===0x30){certs.push(cms.slice(s,t.next));pos=t.next;continue;}}}}catch{}walk(t.contentStart,t.contentEnd,depth+1);}pos=t.next;if(pos-s<2)break;}}walk(0,cms.length,0);return certs;}
-// ---- Byte-level PDF helpers (no regex for structure) ----
-function isWS(c){return c===0x00||c===0x09||c===0x0A||c===0x0C||c===0x0D||c===0x20;}
-function isDelim(c){return c===0x28||c===0x29||c===0x3C||c===0x3E||c===0x5B||c===0x5D||c===0x7B||c===0x7D||c===0x2F||c===0x25;}
-function findKeyword(bytes,kw,start){ // byte-exact search
-  outer: for(let i=start;i+kw.length<=bytes.length;i++){for(let j=0;j<kw.length;j++){if(bytes[i+j]!==kw.charCodeAt(j))continue outer;}return i;}return -1;}
-function findKeywordBackward(bytes,kw,from){for(let i=Math.min(from,bytes.length-kw.length);i>=0;i--){let ok=true;for(let j=0;j<kw.length;j++){if(bytes[i+j]!==kw.charCodeAt(j)){ok=false;break;}}if(ok)return i;}return -1;}
-function decodeLatin(bytes){return new TextDecoder('windows-1252').decode(bytes);}
-function parseIntAt(bytes,pos){let p=pos;while(p<bytes.length&&isWS(bytes[p]))p++;let s='';let neg=false;if(bytes[p]===0x2D){neg=true;p++;}while(p<bytes.length&&bytes[p]>=0x30&&bytes[p]<=0x39){s+=String.fromCharCode(bytes[p]);p++;}if(!s)err('INCOMPLETE: ','Expected integer in PDF structure');return{value:neg?-parseInt(s,10):parseInt(s,10),next:p};}
-// Parse a PDF dict at byte offset, returns {map:Map name-> {rawStart,rawEnd,text,kind}, end}
-function parseDictAt(bytes,start){ // start at '<<'
-  if(bytes[start]!==0x3C||bytes[start+1]!==0x3C)err('INCOMPLETE: ','Expected << dict');
-  let p=start+2, depth=1; const map=new Map(); let keyStart=-1;
-  // We parse keys /Name and capture value raw span by scanning balanced delimiters, handling strings/hex/arrays/dicts
-  while(p<bytes.length){ while(p<bytes.length&&isWS(bytes[p]))p++; if(p>=bytes.length)err('INCOMPLETE: ','Unterminated dict');
-    if(bytes[p]===0x3E&&bytes[p+1]===0x3E){p+=2;depth--;if(depth===0)break;continue;}
-    if(bytes[p]===0x3C&&bytes[p+1]===0x3C){p+=2;depth++;continue;}
-    if(bytes[p]===0x2F){ // name
-      let q=p+1; while(q<bytes.length&&!isWS(bytes[q])&&!isDelim(bytes[q]))q++; const name=decodeLatin(bytes.slice(p+1,q)); p=q;
-      while(p<bytes.length&&isWS(bytes[p]))p++; const vStart=p; let vEnd=p; let kind='atom';
-      // value: dict, array, hex, string, name, number, ref, bool/null
-      if(bytes[p]===0x3C&&bytes[p+1]===0x3C){let d=1;p+=2;while(p<bytes.length&&d>0){if(bytes[p]===0x3C&&bytes[p+1]===0x3C){d++;p+=2;}else if(bytes[p]===0x3E&&bytes[p+1]===0x3E){d--;p+=2;}else if(bytes[p]===0x28){let e=1;p++;while(p<bytes.length&&e>0){if(bytes[p]===0x5C)p+=2;else if(bytes[p]===0x28){e++;p++;}else if(bytes[p]===0x29){e--;p++;}else p++;}}else if(bytes[p]===0x3C){p++;while(p<bytes.length&&bytes[p]!==0x3E)p++;if(p<bytes.length)p++;}else p++;}vEnd=p;kind='dict';}
-      else if(bytes[p]===0x5B){let d=1;p++;while(p<bytes.length&&d>0){if(bytes[p]===0x5B)d++;else if(bytes[p]===0x5D){d--;if(d===0){p++;break;}}else if(bytes[p]===0x28){let e=1;p++;while(p<bytes.length&&e>0){if(bytes[p]===0x5C)p+=2;else if(bytes[p]===0x28){e++;p++;}else if(bytes[p]===0x29){e--;p++;}else p++;}}else if(bytes[p]===0x3C&&bytes[p+1]!==0x3C){p++;while(p<bytes.length&&bytes[p]!==0x3E)p++;if(p<bytes.length)p++;}else p++;}vEnd=p;kind='array';}
-      else if(bytes[p]===0x3C){p++;while(p<bytes.length&&bytes[p]!==0x3E)p++;if(p<bytes.length)p++;vEnd=p;kind='hex';}
-      else if(bytes[p]===0x28){let e=1;p++;while(p<bytes.length&&e>0){if(bytes[p]===0x5C)p+=2;else if(bytes[p]===0x28){e++;p++;}else if(bytes[p]===0x29){e--;p++;}else p++;}vEnd=p;kind='string';}
-      else if(bytes[p]===0x2F){ p++; while(p<bytes.length&&!isWS(bytes[p])&&!isDelim(bytes[p]))p++; kind='name'; vEnd=p; }
-      else {while(p<bytes.length&&!isWS(bytes[p])&&!isDelim(bytes[p]))p++; // could be ref: check if next tokens are int int R — need to extend: if value is number, peek ahead for "int R"
-        // Peek: skip WS, parse int, skip WS, check 'R'
-        let save=p; let q2=p; while(q2<bytes.length&&isWS(bytes[q2]))q2++; let n1={next:q2}; let q3=q2; try{ if(q2<bytes.length&&bytes[q2]>=0x30&&bytes[q2]<=0x39){ n1=parseIntAt(bytes,q2); q3=n1.next; } }catch{ q3=q2; } while(q3<bytes.length&&isWS(bytes[q3]))q3++; if(bytes[q3]===0x52&&(q3+1>=bytes.length||isWS(bytes[q3+1])||isDelim(bytes[q3+1]))){p=q3+1;kind='ref';} else {p=save;kind='atom';}
-        vEnd=p;}
-      map.set(name,{rawStart:vStart,rawEnd:vEnd,text:decodeLatin(bytes.slice(vStart,vEnd)),kind});
-      continue;
-    }
-    p++; // skip unexpected
-  }
-  return{map,end:p};
+function findSignature(bytes){const text=new TextDecoder('latin1').decode(bytes);const re=/\/ByteRange\s*\[\s*(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*\]/g;const found=[];let m;while((m=re.exec(text))!==null){const br=m.slice(1).map(Number);if(br[0]!==0||br[1]<=0||br[2]<=br[1]||br[3]<=0||br[2]+br[3]>bytes.length)continue;const gs=br[0]+br[1],ge=br[2];if(bytes[gs]!==60||bytes[ge-1]!==62)continue;const rawHex=new TextDecoder('latin1').decode(bytes.subarray(gs+1,ge-1)).replace(/\s/g,'');if(!rawHex||rawHex.length%2||!/^[0-9a-f]+$/i.test(rawHex))continue;const cms=new Uint8Array(rawHex.length/2);for(let i=0;i<cms.length;i++)cms[i]=parseInt(rawHex.slice(i*2,i*2+2),16);found.push({br,gs,ge,cms})}if(found.length!==1)fail(found.length?'Multiple PDF signatures detected; this verifier currently accepts one signature at a time.':'No supported PDF signature /ByteRange found.');return found[0]}
+async function parseCertificate(der){const {Certificate}=await import('https://esm.sh/pkijs@3.2.4');return Certificate.fromBER(der.buffer.slice(der.byteOffset,der.byteOffset+der.byteLength))}
+async function verify(file){if(!isSecureContext||!crypto.subtle)fail('Secure browser cryptography is unavailable. Open this page over HTTPS.');if(file.size>MAX)fail('File exceeds 25 MB.');const bytes=new Uint8Array(await file.arrayBuffer());if(new TextDecoder().decode(bytes.subarray(0,5))!=='%PDF-')fail('The selected file is not a PDF.');
+ const sig=findSignature(bytes),cms=parseCms(sig.cms);if(cms.digestOid!=='2.16.840.1.101.3.4.2.1')fail('Unsupported digest algorithm: '+cms.digestOid);if(cms.sigAlgOid!=='1.2.840.113549.1.1.11')fail('Unsupported signature algorithm: '+cms.sigAlgOid);
+ const signed=new Uint8Array(sig.br[1]+sig.br[3]);signed.set(bytes.subarray(0,sig.br[1]),0);signed.set(bytes.subarray(sig.br[2],sig.br[2]+sig.br[3]),sig.br[1]);
+ const calculated=await digest('SHA-256',signed);if(hex(calculated)!==hex(cms.messageDigest))fail('CMS messageDigest does not match the PDF ByteRange. The signed content has changed or the signature is malformed.');
+ if(cms.certs.length!==1)fail('Expected exactly one embedded certificate; found '+cms.certs.length+'.');
+ const certHash=hex(await digest('SHA-1',cms.certs[0]));if(certHash!==PIN)fail('Signer certificate fingerprint does not match the authorized ABKSPV certificate.');
+ const cert=await parseCertificate(cms.certs[0]);const spki=cert.subjectPublicKeyInfo.toSchema().toBER(false);const key=await crypto.subtle.importKey('spki',spki,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']);
+ const valid=await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,cms.signature,cms.signedAttrsDER);if(!valid)fail('RSA signature verification failed for the CMS signed attributes.');
+ const subj=cert.subject.typesAndValues.map(x=>({oid:x.type,value:String(x.value.valueBlock.value)}));const field=id=>subj.find(x=>x.oid===id)?.value||'Not present';
+ if(field('2.5.4.3')!=='ABKSPV ENTERPRISE')fail('Certificate common name does not match ABKSPV ENTERPRISE.');
+ if(field('1.2.840.113549.1.9.1').toLowerCase()!=='abkspv@gmail.com')fail('Certificate email does not match the pinned ABKSPV identity.');
+ const revisionEnd=sig.br[2]+sig.br[3];if(revisionEnd!==bytes.length)fail('Signature is valid for an earlier PDF revision, but additional bytes exist after the signed revision. Treat the current file as modified or not fully covered.');
+ const now=new Date(),notBefore=cert.notBefore.value,notAfter=cert.notAfter.value;const dateStatus=now>=notBefore&&now<=notAfter?'Currently within certificate validity period':'Certificate is outside its current validity period';
+ return{fingerprint:certHash,cn:field('2.5.4.3'),email:field('1.2.840.113549.1.9.1'),notBefore:notBefore.toISOString(),notAfter:notAfter.toISOString(),dateStatus,range:sig.br};
 }
-class PdfParser{
-  constructor(bytes){this.bytes=bytes;this.text=decodeLatin(bytes);this.objects=new Map();this.xref=new Map();this.trailers=[];this.revisions=[];this.objStmCache=new Map();}
-  async parse(){
-    if(this.bytes.length<8||decodeLatin(this.bytes.slice(0,5))!=='%PDF-')err('FAILED: ','Not a PDF (missing %PDF- header).');
-    // startxref: search backward for keyword bytes
-    const sx=findKeywordBackward(this.bytes,'startxref',this.bytes.length-1); if(sx===-1)err('INCOMPLETE: ','No startxref.');
-    let p=sx+9; while(p<this.bytes.length&&isWS(this.bytes[p]))p++; const num=parseIntAt(this.bytes,p); let offset=num.value;
-    let hops=0; const seenOffsets=new Set(); this.xrefError=null;
-    try{
-    while(offset>=0&&hops<MAX_XREF){hops++; if(seenOffsets.has(offset))err('INCOMPLETE: ','Circular xref chain.'); seenOffsets.add(offset); if(offset<0||offset>=this.bytes.length)err('INCOMPLETE: ','startxref offset out of range.');
-      // Check if at offset we have 'xref' keyword or an object header
-      let q=offset; while(q<this.bytes.length&&isWS(this.bytes[q]))q++;
-      if(this.bytes[q]===0x78&&this.bytes[q+1]===0x72&&this.bytes[q+2]===0x65&&this.bytes[q+3]===0x66){ // xref
-        const rev=await this.parseXrefTable(q); this.revisions.push(rev); if(rev.prev===-1)break; offset=rev.prev; continue;
-      }
-      // Else must be xref stream object: parse "N G obj << ... >>"
-      const hdr=parseIntAt(this.bytes,q); const hdr2=parseIntAt(this.bytes,hdr.next); let r=hdr2.next; while(r<this.bytes.length&&isWS(this.bytes[r]))r++;
-      if(!(this.bytes[r]===0x6F&&this.bytes[r+1]===0x62&&this.bytes[r+2]===0x6A))err('INCOMPLETE: ','startxref does not point to xref table or xref stream.');
-      r+=3; while(r<this.bytes.length&&isWS(this.bytes[r]))r++;
-      if(!(this.bytes[r]===0x3C&&this.bytes[r+1]===0x3C))err('INCOMPLETE: ','Xref stream missing dict.');
-      const dict=parseDictAt(this.bytes,r); const rev=await this.parseXrefStream(hdr.value,dict,r); this.revisions.push(rev);
-      // Hybrid: trailer may have /XRefStm pointing to hybrid xref stream — if present, parse it too and merge, but do not trust it alone
-      if(dict.map.has('XRefStm')){ const xs=parseIntAt(this.bytes,dict.map.get('XRefStm').rawStart); await this.parseHybridXref(xs.value); }
-      if(rev.prev===-1)break; offset=rev.prev;
-    }
-    if(hops>=MAX_XREF)err('INCOMPLETE: ','Xref chain too deep.');
-    }catch(e){ this.xrefError=(e&&e.message)||String(e); this.xref=new Map(); this.trailers=[]; }
-    await this.scanObjects(); // authoritative objects are those in xref; scan is used only to detect hidden/ambiguous objects, not to trust them
-    this.checkHiddenObjects();
-  }
-  async parseHybridXref(offset){ // parse xref stream at offset, merge entries, mark hybrid
-    let q=offset; while(q<this.bytes.length&&isWS(this.bytes[q]))q++; const n1=parseIntAt(this.bytes,q); const n2=parseIntAt(this.bytes,n1.next); let r=n2.next; while(r<this.bytes.length&&isWS(this.bytes[r]))r++; r+=3; while(r<this.bytes.length&&isWS(this.bytes[r]))r++; const dict=parseDictAt(this.bytes,r); await this.parseXrefStream(n1.value,dict,r,true); }
-  async parseXrefTable(start){
-    let p=start+4; const rev={type:'table',prev:-1,trailer:null,entries:[]};
-    // Parse subsections: lines "first count" then count entries "nnnnnnnnnn ggggg n/f"
-    // Use byte scanning line by line
-    let guard=0;
-    while(guard++<10000){ // skip WS/newlines
-      while(p<this.bytes.length&&isWS(this.bytes[p]))p++; if(p>=this.bytes.length)err('INCOMPLETE: ','Truncated xref table.');
-      if(this.bytes[p]===0x74&&this.bytes[p+1]===0x72&&this.bytes[p+2]===0x61){ // trailer
-        p+=7; while(p<this.bytes.length&&isWS(this.bytes[p]))p++; if(!(this.bytes[p]===0x3C&&this.bytes[p+1]===0x3C))err('INCOMPLETE: ','Trailer missing dict.'); const d=parseDictAt(this.bytes,p); rev.trailer=d; this.trailers.push(d); if(d.map.has('Prev')){rev.prev=parseIntAt(this.bytes,d.map.get('Prev').rawStart).value;} if(d.map.has('XRefStm')){ /* hybrid handled by caller */ } return rev;
-      }
-      // subsection header: int int
-      const first=parseIntAt(this.bytes,p); const count=parseIntAt(this.bytes,first.next); p=count.next;
-      for(let i=0;i<count.value;i++){ while(p<this.bytes.length&&isWS(this.bytes[p]))p++; const off=parseIntAt(this.bytes,p); const gen=parseIntAt(this.bytes,off.next); let q=gen.next; while(q<this.bytes.length&&isWS(this.bytes[q]))q++; const typeChar=String.fromCharCode(this.bytes[q]); q++; // skip to end of line
-        if(typeChar==='n'){this.xref.set(first.value+i,{offset:off.value,gen:gen.value,type:'n'}); rev.entries.push(first.value+i);} else if(typeChar!=='f')err('INCOMPLETE: ','Invalid xref entry type.');
-        p=q; while(p<this.bytes.length&&this.bytes[p]!==0x0A&&this.bytes[p]!==0x0D)p++; }
-    }
-    err('INCOMPLETE: ','Xref table parsing exceeded guard.');
-  }
-  async parseXrefStream(objNum,dict,dictStart,isHybrid=false){
-    const rev={type:'stream',prev:-1,trailer:dict,entries:[],objNum}; this.trailers.push(dict);
-    if(dict.map.has('Prev')) rev.prev=parseIntAt(this.bytes,dict.map.get('Prev').rawStart).value;
-    let s=findKeyword(this.bytes,'stream',dict.end); if(s===-1)err('INCOMPLETE: ','Xref stream missing stream keyword.');
-    let ds=s+6; if(this.bytes[ds]===0x0D&&this.bytes[ds+1]===0x0A)ds+=2; else if(this.bytes[ds]===0x0A||this.bytes[ds]===0x0D)ds+=1;
-    let es=findKeyword(this.bytes,'endstream',ds); if(es===-1)err('INCOMPLETE: ','Xref stream missing endstream.');
-    let len=null; if(dict.map.has('Length')||dict.map.has('L')){ const lv=dict.map.get(dict.map.has('Length')?'Length':'L'); if(lv.kind==='ref'){ const refNum=parseIntAt(this.bytes,lv.rawStart).value; const refObj=this.objects.get(refNum); if(refObj) len=parseIntAt(this.bytes,refObj.bodyStart).value; else { len=es-ds; if(this.bytes[es-1]===0x0A)len-=1; if(this.bytes[es-2]===0x0D)len-=1; } } else len=parseIntAt(this.bytes,lv.rawStart).value; }
-    if(len===null)err('INCOMPLETE: ','Xref stream missing /Length.');
-    let raw=this.bytes.slice(ds,ds+len);
-    // W / Index / Size FIRST — predictor needs Columns (= sum W) and row count before inflate is decoded.
-    const wNums=this.resolveW(dict); const w=wNums;
-    let size=0; if(dict.map.has('Size')) size=parseIntAt(this.bytes,dict.map.get('Size').rawStart).value; else err('INCOMPLETE: ','Xref stream missing /Size.');
-    let pairs=[[0,size]]; if(dict.map.has('Index')){ const idxText=dict.map.get('Index').text; const nums=[]; let pp=0; while(pp<idxText.length){ if((idxText[pp]>='0'&&idxText[pp]<='9')||idxText[pp]==='-'){ let s2=''; if(idxText[pp]==='-'){s2+='-';pp++;} while(pp<idxText.length&&idxText[pp]>='0'&&idxText[pp]<='9'){s2+=idxText[pp];pp++;} nums.push(parseInt(s2,10)); } else pp++; } pairs=[]; for(let i=0;i<nums.length;i+=2)pairs.push([nums[i],nums[i+1]]); }
-    const row=w[0]+w[1]+w[2]; const totalRows=pairs.reduce((a,p)=>a+p[1],0);
-    let filter=''; if(dict.map.has('Filter')) filter=dict.map.get('Filter').text; else if(dict.map.has('F')) filter=dict.map.get('F').text;
-    if(filter.includes('FlateDecode')){ try{ raw=await this.inflate(raw); }catch{ err('INCOMPLETE: ','Failed to decompress xref stream.'); }
-      // Predictor: (a) explicit /DecodeParms (or /DP) /Predictor, (b) fallback — if inflated length == rows*(rowLen+1), a filter byte per row is present even if DecodeParms parsing missed it (e.g. /DP abbreviation, indirect DecodeParms). Without this fallback the first byte read as 'type' is garbage like 104.
-      // BRUTE-FORCE: try every plausible decoding, keep the first where EVERY entry type is 0/1/2 and rows consume exactly.
-      // This ends predictor guessing: raw, PNG(cols=row), PNG(cols=DecodeParms), TIFF — whichever validates wins.
-      const candidates=[]; const pushCand=(label,buf)=>{ if(buf) candidates.push([label,buf]); };
-      pushCand('raw', raw);
-      { const dp2=this.getDecodeParms(dict); if(dp2&&dp2.predictor&&dp2.predictor!==1&&dp2.columns) { try{ pushCand('explicit-predictor-'+dp2.predictor, this.applyPredictor(raw, dp2.columns, dp2.predictor, dp2.colors, dp2.bpc)); }catch{} } }
-      try{ pushCand('png-cols=row', this.applyPredictor(raw, row, 15, 1, 8)); }catch{}
-      try{ pushCand('tiff-cols=row', this.applyPredictor(raw, row, 2, 1, 8)); }catch{}
-      let chosen=null; for(const [label,buf] of candidates){ if(buf.length!==totalRows*row) continue; let ok=true; let pp=0; for(const [f,c] of pairs){ for(let ii=0;ii<c;ii++){ let ty=1; if(w[0]>0){ ty=0; for(let k=0;k<w[0];k++) ty=(ty<<8)|buf[pp+k]; } if(ty!==0&&ty!==1&&ty!==2){ ok=false; break; } pp+=row; } if(!ok) break; } if(ok){ chosen=[label,buf]; break; } }
-      if(chosen){ this.xrefDecoding=chosen[0]; raw=chosen[1]; } else { this.xrefDecoding='none-valid'; /* fall through with raw — row loop below will throw the precise type error */ }
-    } else if(filter&&filter!=='/FlateDecode'&&filter!=='[]'){ err('INCOMPLETE: ','Unsupported xref stream filter '+filter+'.'); }
-    this.xrefDiag={filter:filter, w:w.slice(), row:row, totalRows:totalRows, inflatedLen:raw.length, decoding:this.xrefDecoding||'raw', pairs:pairs};
-    let pos=0; for(const [first,count] of pairs){ for(let i=0;i<count;i++){ if(pos+row>raw.length)err('INCOMPLETE: ','Xref stream truncated.'); let type=1; if(w[0]>0){type=0; for(let k=0;k<w[0];k++)type=(type<<8)|raw[pos+k];} let f2=0; for(let k=0;k<w[1];k++)f2=(f2<<8)|raw[pos+w[0]+k]; let f3=0; for(let k=0;k<w[2];k++)f3=(f3<<8)|raw[pos+w[0]+w[1]+k]; if(type===1){this.xref.set(first+i,{offset:f2,gen:f3,type:'n'}); rev.entries.push(first+i);} else if(type===2){this.xref.set(first+i,{objStm:f2,index:f3,type:'c'}); rev.entries.push(first+i);} else if(type!==0){err('INCOMPLETE: ','Unknown xref stream entry type '+type+' at row for object '+(first+i)+' (W=['+w.join(',')+'], rowLen='+row+', pos='+pos+', inflatedLen='+raw.length+', expectedRows='+totalRows+').');} pos+=row; } }
-    return rev;
-  }
-  async inflate(raw){ const ds=new DecompressionStream('deflate'); const st=new Blob([raw]).stream().pipeThrough(ds); const buf=await new Response(st).arrayBuffer(); return new Uint8Array(buf); }
-  applyPredictor(raw, columns, predictor, colors=1, bpc=8){
-    if(!predictor || predictor===1 || !columns || columns<=0) return raw;
-    if(predictor===2){
-      const bpp=Math.max(1, Math.ceil(colors*bpc/8)); const rowLen=columns*bpp; const out=new Uint8Array(raw.length);
-      for(let off=0; off+rowLen<=raw.length; off+=rowLen){ for(let i=0;i<rowLen;i++){ const left=(i>=bpp)?out[off+i-bpp]:0; out[off+i]=(raw[off+i]+left)&0xFF; } }
-      return out;
-    }
-    if(predictor<10||predictor>15) err('INCOMPLETE: ','Unsupported DecodeParms Predictor '+predictor+'.');
-    const bpp=Math.max(1, Math.ceil(colors*bpc/8)); const rowLen=columns*bpp;
-    let srcPos=0, dstPos=0; const out=new Uint8Array(raw.length); const prev=new Uint8Array(rowLen);
-    while(srcPos<raw.length){
-      if(srcPos+1+rowLen>raw.length) err('INCOMPLETE: ','Predictor row truncated (expected '+(rowLen+1)+' bytes, got '+(raw.length-srcPos)+').');
-      const f=raw[srcPos++]; if(f<0||f>4) err('INCOMPLETE: ','Invalid PNG predictor filter byte '+f+'.');
-      const row=raw.slice(srcPos, srcPos+rowLen); srcPos+=rowLen;
-      for(let i=0;i<rowLen;i++){
-        const a=i>=bpp?out[dstPos+i-bpp]:0; const b=prev[i]; const c=i>=bpp?prev[i-bpp]:0;
-        let pred=0; if(f===1) pred=a; else if(f===2) pred=b; else if(f===3) pred=((a+b)>>1); else if(f===4){ const p=a+b-c; const pa=Math.abs(p-a), pb=Math.abs(p-b), pc=Math.abs(p-c); pred=(pa<=pb&&pa<=pc)?a:(pb<=pc?b:c); }
-        out[dstPos+i]=(row[i]+pred)&0xFF;
-      }
-      prev.set(out.subarray(dstPos, dstPos+rowLen)); dstPos+=rowLen;
-    }
-    return out.subarray(0, dstPos);
-  }
-  getDecodeParms(dict){
-    let key=null; if(dict.map.has('DecodeParms')) key='DecodeParms'; else if(dict.map.has('DP')) key='DP';
-    if(!key) return null;
-    const e=dict.map.get(key); let txt=e.text||'';
-    if(e.kind==='ref'){ const refNum=parseIntAt(this.bytes, e.rawStart).value; const ro=this.objects.get(refNum); if(ro) txt=ro.body; }
-    const numFor=(key)=>{ const mm=new RegExp('/'+key+'\\s+(-?\\d+)').exec(txt); return mm?parseInt(mm[1],10):null; };
-    const predictor=numFor('Predictor'); const columns=numFor('Columns'); const colors=numFor('Colors'); const bpc=numFor('BitsPerComponent');
-    if(predictor===null && columns===null) return null;
-    return {predictor: predictor??1, columns: columns??0, colors: colors??1, bpc: bpc??8};
-  }
-  resolveW(dict){
-    if(!dict.map.has('W')) err('INCOMPLETE: ','Xref stream missing /W.');
-    const e=dict.map.get('W'); let txt=e.text||'';
-    if(e.kind==='ref'){ const refNum=parseIntAt(this.bytes, e.rawStart).value; const ro=this.objects.get(refNum); if(!ro) err('INCOMPLETE: ','Xref /W points to missing object '+refNum+'.'); txt=ro.body; }
-    const nums=[]; const re=/-?\d+/g; let mm; while((mm=re.exec(txt))!==null) nums.push(parseInt(mm[0],10));
-    if(nums.length!==3) err('INCOMPLETE: ','Xref stream /W must have 3 entries, got '+nums.length+'.');
-    return nums;
-  }
-  async scanObjects(){
-    // Scan for "N G obj" by byte keyword ' obj' — this is locator only. Every object found must be validated against xref; mismatch -> INCOMPLETE (hidden objects).
-    // We scan by searching for ' obj' and back-tracking to parse "N G"
-    let pos=0; let count=0; const found=new Map();
-    while(true){ const idx=findKeyword(this.bytes,' obj',pos); if(idx===-1)break; pos=idx+4;
-      // Backtrack: parse "N G" before idx: find start of line / whitespace
-      let s=idx-1; while(s>=0&&!isWS(this.bytes[s]))s--; while(s>=0&&isWS(this.bytes[s]))s--; while(s>=0&&!isWS(this.bytes[s]))s--; let lineStart=s+1; // line contains "N G"
-      // Parse two ints from lineStart
-      try{ const n1=parseIntAt(this.bytes,lineStart); const n2=parseIntAt(this.bytes,n1.next); if(count++>MAX_OBJECTS)err('INCOMPLETE: ','Too many objects (max '+MAX_OBJECTS+').');
-        const objNum=n1.value, gen=n2.value; let bodyStart=idx+4; while(bodyStart<this.bytes.length&&isWS(this.bytes[bodyStart]))bodyStart++;
-        const endIdx=findKeyword(this.bytes,'endobj',bodyStart); if(endIdx===-1)continue;
-        if(!found.has(objNum)) found.set(objNum,{num:objNum,gen,offset:lineStart,bodyStart,bodyEnd:endIdx,body:decodeLatin(this.bytes.slice(bodyStart,endIdx)),dict:null});
-      }catch{ continue; }
-    }
-    // Merge: xref is authoritative. If scan found object not in xref, it is hidden/ambiguous -> mark
-    this.scanFound=found; this.objects=found; // objects map is scan-found, but we will check xref coverage below
-    // Resolve ObjStm compressed objects into objects map as virtual objects (with offset = ObjStm offset)
-    // For each xref entry type 'c', decompress its ObjStm and add virtual objects
-    const objStmNums=new Set(); for(const [num,entry] of this.xref.entries()){ if(entry.type==='c') objStmNums.add(entry.objStm); }
-    // V39: also decompress EVERY ObjStm found by scanning the file itself. If xref failed / was cleared,
-    // compressed objects (e.g. object 34 = AcroForm field / Sig dict inside an ObjStm) would otherwise look 'missing'.
-    for(const [num,o] of found.entries()){ if(o.body && (o.body.includes('/ObjStm') || o.body.includes('/Type/ObjStm') || o.body.includes('/Type /ObjStm'))) objStmNums.add(num); }
-    for(const stmNum of objStmNums){ const stmObj=found.get(stmNum); if(!stmObj) continue; try{ const comp=await this.decompressObjStm(stmObj); for(const [cn,body] of comp.entries()){ if(!this.objects.has(cn)) this.objects.set(cn,{num:cn,gen:0,offset:stmObj.offset,bodyStart:stmObj.bodyStart,bodyEnd:stmObj.bodyEnd,body,dict:null,compressed:true,objStm:stmNum}); } }catch(e){ err('INCOMPLETE: ','Failed to decompress ObjStm '+stmNum+': '+(e.message||e)); } }
-  }
-  checkHiddenObjects(){
-    if(this.xrefError) return; // xref index unusable — scan is authoritative, signature crypto still proves integrity
-    if(this.xref.size===0) return;
-    for(const [num,obj] of this.scanFound.entries()){ if(obj.compressed) continue; if(!this.xref.has(num)){ err('INCOMPLETE: ','Hidden / ambiguous object '+num+' found in file but not in xref. Cannot trust document structure.'); } else { const xe=this.xref.get(num); if(xe.type==='n'&&xe.offset!==obj.offset){ err('INCOMPLETE: ','Xref offset mismatch for object '+num+' (xref '+xe.offset+' vs actual '+obj.offset+'). Ambiguous structure.'); } } }
-    // Also: xref entries pointing to non-existent objects -> INCOMPLETE
-    for(const [num,entry] of this.xref.entries()){ if(entry.type==='n'&&!this.scanFound.has(num)) err('INCOMPLETE: ','Xref references missing object '+num+'.'); }
-  }
-  async decompressObjStm(stmObj){
-    if(this.objStmCache.has(stmObj.num))return this.objStmCache.get(stmObj.num);
-    // Parse dict in stmObj body to get /N /First /Filter /Length, find stream bytes via byte offsets
-    let dictStart=findKeyword(this.bytes,'<<',stmObj.bodyStart); if(dictStart===-1||dictStart>stmObj.bodyEnd)err('INCOMPLETE: ','ObjStm missing dict.');
-    const dict=parseDictAt(this.bytes,dictStart); let s=findKeyword(this.bytes,'stream',dict.end); if(s===-1)err('INCOMPLETE: ','ObjStm missing stream.'); let ds=s+6; if(this.bytes[ds]===0x0D&&this.bytes[ds+1]===0x0A)ds+=2; else if(this.bytes[ds]===0x0A||this.bytes[ds]===0x0D)ds+=1;
-    let len=null; if(dict.map.has('Length')){ const lv=dict.map.get('Length'); if(lv.kind==='ref'){ const rn=parseIntAt(this.bytes,lv.rawStart).value; const ro=this.objects.get(rn); if(ro) len=parseIntAt(this.bytes,ro.bodyStart).value; } else len=parseIntAt(this.bytes,lv.rawStart).value; }
-    if(len===null)err('INCOMPLETE: ','ObjStm missing /Length.');
-    let raw=this.bytes.slice(ds,ds+len); let filter=''; if(dict.map.has('Filter'))filter=dict.map.get('Filter').text;
-    if(filter.includes('FlateDecode')){ raw=await this.inflate(raw); const dp=this.getDecodeParms(dict); if(dp && dp.predictor && dp.predictor!==1){ if(!dp.columns) err('INCOMPLETE: ','ObjStm predictor set but /Columns missing.'); raw=this.applyPredictor(raw, dp.columns, dp.predictor, dp.colors, dp.bpc); } } else if(filter&&filter!=='/FlateDecode'&&filter!=='[]'){ err('INCOMPLETE: ','Unsupported ObjStm filter '+filter+'.'); }
-    const txt=decodeLatin(raw); if(!dict.map.has('N')||!dict.map.has('First'))err('INCOMPLETE: ','ObjStm missing /N or /First.');
-    const n=parseIntAt(this.bytes,dict.map.get('N').rawStart).value; const first=parseIntAt(this.bytes,dict.map.get('First').rawStart).value;
-    if(n<=0||n>1000)err('INCOMPLETE: ','ObjStm /N out of range.');
-    const header=txt.slice(0,first).trim().split(/\s+/).map(Number); if(header.length<n*2)err('INCOMPLETE: ','ObjStm header truncated.');
-    const map=new Map(); for(let i=0;i<n;i++){ const objNum=header[i*2]; const off=header[i*2+1]; const nextOff=(i+1<n)?header[(i+1)*2+1]:txt.length; if(off<0||nextOff<off)err('INCOMPLETE: ','ObjStm offset invalid.'); map.set(objNum,txt.slice(first+off,first+nextOff)); }
-    this.objStmCache.set(stmObj.num,map); return map;
-  }
-  getObject(num){return this.objects.get(num)||null;}
-  // Resolve ref text "N G R" with cycle detection
-  resolveRef(refText,seen=new Set(),depth=0){ if(depth>MAX_DEPTH)err('INCOMPLETE: ','Reference depth exceeded.'); const t=refText.trim().split(/\s+/); if(t.length<3||t[2]!=='R')return null; const num=parseInt(t[0],10); if(seen.has(num))err('INCOMPLETE: ','Circular reference to object '+num+'.'); seen.add(num); let obj=this.getObject(num); if(!obj && this._objStmRetry!==true){ this._objStmRetry=true; /* lazy retry: decompress any ObjStm not yet tried */ for(const [sn,so] of (this.scanFound||new Map()).entries()){ if(so.body && so.body.includes('ObjStm')){ try{ /* decompressObjStm is async — handled in scan; here do a sync re-scan fallback via raw search below */ }catch{} } } const rawSearch=this._findObjectRaw(num); if(rawSearch) { this.objects.set(num, rawSearch); obj=rawSearch; } } if(!obj)err('INCOMPLETE: ','Reference to missing object '+num+'.'); return obj; }
-  _findObjectRaw(num){ for(let gen=0; gen<10; gen++){ const pat=num+' '+gen+' obj'; const idx=findKeyword(this.bytes, pat, 0); if(idx===-1) continue; let bodyStart=idx+pat.length; while(bodyStart<this.bytes.length&&isWS(this.bytes[bodyStart]))bodyStart++; const endIdx=findKeyword(this.bytes,'endobj',bodyStart); if(endIdx===-1) continue; return {num:num,gen:gen,offset:idx,bodyStart:bodyStart,bodyEnd:endIdx,body:decodeLatin(this.bytes.slice(bodyStart,endIdx)),dict:null}; } return null; }
-  findCatalog(){ for(const tr of this.trailers){ if(tr.map.has('Root')){ const ref=tr.map.get('Root'); if(ref.kind==='ref') return this.resolveRef(ref.text); } } for(const o of this.objects.values()){ if(o.body.includes('/Type')&&o.body.includes('/Catalog')) return o; } err('INCOMPLETE: ','Catalog not found.'); }
-  getDict(obj){ if(obj.dict) return obj.dict; // parse first dict in body
-    const bytes=this.bytes; let start=-1; if(obj.compressed){ // body is text, need to parse from text - use byte parser on encoded text bytes
-      const b=Uint8Array.from(obj.body,x=>x.charCodeAt(0)&0xFF); // latin1 approx - for dict parsing of compressed objects, use text bytes
-      const idx=b.indexOf(0x3C); if(idx!==-1&&b[idx+1]===0x3C){ const d=parseDictAt(b,idx); obj.dict=d; return d; } err('INCOMPLETE: ','Compressed object '+obj.num+' has no dict.');
-    }
-    start=findKeyword(bytes,'<<',obj.bodyStart); if(start===-1||start>obj.bodyEnd)err('INCOMPLETE: ','Object '+obj.num+' has no dict.'); const d=parseDictAt(bytes,start); obj.dict=d; return d; }
-}
-function parseSigDict(parser,sigObj){
-  const dict=parser.getDict(sigObj);
-  if(!dict.map.has('ByteRange'))err('INCOMPLETE: ','Sig dict '+sigObj.num+' missing /ByteRange.');
-  if(!dict.map.has('Contents'))err('INCOMPLETE: ','Sig dict '+sigObj.num+' missing /Contents.');
-  const brEntry=dict.map.get('ByteRange'); if(brEntry.kind!=='array')err('INCOMPLETE: ','Sig ByteRange not array.');
-  // Parse 4 ints from ByteRange array text via byte parser
-  const brBytes=new TextEncoder().encode(brEntry.text); const nums=[]; let pp=0; while(pp<brBytes.length){ while(pp<brBytes.length&&(isWS(brBytes[pp])||brBytes[pp]===0x5B||brBytes[pp]===0x5D))pp++; if(pp>=brBytes.length)break; const v=parseIntAt(brBytes,pp); nums.push(v.value); pp=v.next; }
-  if(nums.length!==4)err('FAILED: ','Sig ByteRange must have 4 numbers.');
-  if(!nums.every(Number.isSafeInteger))err('FAILED: ','Sig ByteRange unsafe number.');
-  const contentsEntry=dict.map.get('Contents'); if(contentsEntry.kind!=='hex')err('INCOMPLETE: ','Sig /Contents must be hex string.');
-  // PROOF: ByteRange and Contents must both lie inside same dict byte range [dictStart, dictEnd]
-  // We have dict raw offsets: need dict start/end from parser — recompute: find dict start via getDict, we stored end in dict.end but not start. Use sigObj bodyStart..bodyEnd as dict container: both entries must be inside sigObj body span.
-  if(!(brEntry.rawStart>=sigObj.bodyStart&&brEntry.rawEnd<=sigObj.bodyEnd&&contentsEntry.rawStart>=sigObj.bodyStart&&contentsEntry.rawEnd<=sigObj.bodyEnd))err('INCOMPLETE: ','ByteRange/Contents not inside same Sig dict '+sigObj.num+'.');
-  // For compressed Sig dicts, Contents cannot be in ObjStm (PDF spec: Sig Contents must not be compressed) — fail
-  if(sigObj.compressed)err('INCOMPLETE: ','Signature dictionary in compressed object stream — unsupported / ambiguous.');
-  let subFilter=''; if(dict.map.has('SubFilter')) subFilter=dict.map.get('SubFilter').text.replace('/','').trim();
-  if(subFilter&&!ALLOWED_SUBFILTER.has(subFilter))err('INCOMPLETE: ','Unsupported signature SubFilter '+subFilter+'.');
-  return{objNum:sigObj.num,byteRange:nums,subFilter,contentsRawStart:contentsEntry.rawStart,contentsRawEnd:contentsEntry.rawEnd,brRawStart:brEntry.rawStart,brRawEnd:brEntry.rawEnd,dict};
-}
-function findSigDicts(parser){
-  const sigs=[]; const catalog=parser.findCatalog(); const catDict=parser.getDict(catalog);
-  let acroObj=null; if(catDict.map.has('AcroForm')){ const ref=catDict.map.get('AcroForm'); if(ref.kind==='ref') acroObj=parser.resolveRef(ref.text); else err('INCOMPLETE: ','Catalog /AcroForm not a reference.'); }
-  if(!acroObj) err('FAILED: ','No AcroForm / signature field found.');
-  const acroDict=parser.getDict(acroObj); if(!acroDict.map.has('Fields'))err('FAILED: ','AcroForm has no /Fields.');
-  const fieldsEntry=acroDict.map.get('Fields'); if(fieldsEntry.kind!=='array')err('INCOMPLETE: ','AcroForm /Fields not array.');
-  // Parse refs in Fields array text
-  const fieldNums=[]; { const txt=fieldsEntry.text; const parts=txt.replace(/\[/g,' ').replace(/\]/g,' ').trim().split(/\s+/); for(let i=0;i+2<parts.length;i+=3){ if(parts[i+2]==='R') fieldNums.push(parseInt(parts[i],10)); } }
-  for(const fn of fieldNums){ const fieldObj=parser.getObject(fn); if(!fieldObj)err('INCOMPLETE: ','AcroForm field '+fn+' missing.'); const fDict=parser.getDict(fieldObj);
-    if(fDict.map.has('V')){ const v=fDict.map.get('V'); if(v.kind==='ref'){ const sigObj=parser.resolveRef(v.text); sigs.push(parseSigDict(parser,sigObj)); } else if(v.kind==='dict'){ // Inline Sig dict — must still have ByteRange/Contents inside this field dict — treat as Sig dict in field object
-        sigs.push(parseSigDict(parser,fieldObj)); } }
-    if(fDict.map.has('Kids')){ const kids=fDict.map.get('Kids'); if(kids.kind==='array'){ const kt=kids.text.replace(/\[/g,' ').replace(/\]/g,' ').trim().split(/\s+/); for(let i=0;i+2<kt.length;i+=3){ if(kt[i+2]==='R'){ const kid=parser.getObject(parseInt(kt[i],10)); if(kid){ const kd=parser.getDict(kid); if(kd.map.has('V')){ const vv=kd.map.get('V'); if(vv.kind==='ref'){ const so=parser.resolveRef(vv.text); sigs.push(parseSigDict(parser,so)); } } } } } } }
-  }
-  if(sigs.length===0)err('FAILED: ','No digital signature found.');
-  if(sigs.length>MAX_SIGS)err('FAILED: ','Too many signatures (max '+MAX_SIGS+').');
-  // Deduplicate by ByteRange
-  const seen=new Set(); const uniq=[]; for(const s of sigs){ const k=s.byteRange.join(','); if(!seen.has(k)){seen.add(k);uniq.push(s);} } return uniq;
-}
-async function validateTrailing(parser,maxRevisionEnd){
-  if(maxRevisionEnd===parser.bytes.length) return{type:'NONE',detail:'No data after signed revision.'};
-  if(maxRevisionEnd>parser.bytes.length) err('FAILED: ','Revision end beyond file.');
-  // Trailing bytes must be a valid incremental revision: objects + xref + trailer + %%EOF, or DSS-only
-  // Collect objects whose offset >= maxRevisionEnd (scanFound)
-  const trailingObjs=[]; for(const o of parser.scanFound.values()){ if(o.offset>=maxRevisionEnd) trailingObjs.push(o); }
-  if(trailingObjs.length===0){ const tail=decodeLatin(parser.bytes.slice(maxRevisionEnd)); if(tail.includes('xref')||tail.includes('trailer')) return{type:'XREF_ONLY',detail:'Trailing contains only xref/trailer.'}; err('INCOMPLETE: ','Trailing data has no parseable objects. Cannot prove DSS-only.'); }
-  // DSS graph: Catalog (latest) -> /DSS -> Certs/OCSPs/CRLs/VRI
-  let dssNum=-1; try{ const cat=parser.findCatalog(); const cd=parser.getDict(cat); if(cd.map.has('DSS')){ const d=cd.map.get('DSS'); if(d.kind==='ref') dssNum=parseInt(d.text.split(/\s+/)[0],10); } }catch{}
-  const allowed=new Set(); if(dssNum!==-1){ allowed.add(dssNum); const dssObj=parser.getObject(dssNum); if(dssObj){ const dd=parser.getDict(dssObj); for(const k of ['Certs','OCSPs','CRLs','VRI']){ if(dd.map.has(k)){ const e=dd.map.get(k); if(e.kind==='array'){ const parts=e.text.replace(/\[/g,' ').replace(/\]/g,' ').trim().split(/\s+/); for(let i=0;i+2<parts.length;i+=3){ if(parts[i+2]==='R') allowed.add(parseInt(parts[i],10)); } } else if(e.kind==='ref'){ allowed.add(parseInt(e.text.split(/\s+/)[0],10)); } else if(e.kind==='dict'){ // VRI dict: values are refs — parse its text for "N G R"
-          const parts=e.text.split(/\s+/); for(let i=0;i+2<parts.length;i++){ if(parts[i+2]==='R') allowed.add(parseInt(parts[i],10)); } } } }
-    // Also expand VRI referenced objects' refs (VRI -> Cert/OCSP/CRL refs)
-    const vriObjs=[...allowed]; for(const vn of vriObjs){ const vo=parser.getObject(vn); if(vo){ try{ const vd=parser.getDict(vo); for(const [kk,ee] of vd.map.entries()){ if(ee.kind==='array'){ const pp=ee.text.replace(/\[/g,' ').replace(/\]/g,' ').trim().split(/\s+/); for(let i=0;i+2<pp.length;i+=3){ if(pp[i+2]==='R') allowed.add(parseInt(pp[i],10)); } } else if(ee.kind==='ref'){ allowed.add(parseInt(ee.text.split(/\s+/)[0],10)); } } }catch{} } }
-  }
-  }
-  const FORBIDDEN=['/Contents','/Type /Page','/Type/Page','/Annots','/Kids','/MediaBox','/Resources','/AcroForm','/Encrypt','/Info','/Root','/Metadata','/JavaScript','/AA','/OpenAction','/EmbeddedFiles','/Perms','/PieceInfo','/StructTreeRoot','/Font','/XObject','/ExtGState'];
-  for(const o of trailingObjs){ if(o.body.includes('/Type')&&o.body.includes('/XRef')) continue; if(o.body.includes('/Type')&&o.body.includes('/Catalog')&&o.body.includes('/DSS')) continue; for(const f of FORBIDDEN){ if(o.body.includes(f)) err('FAILED: ','Document modified after signing — trailing object '+o.num+' contains '+f+'.'); }
-    if(dssNum===-1){ err('FAILED: ','Document modified after signing — trailing object '+o.num+' not in DSS graph (no Catalog /DSS).'); }
-    if(!allowed.has(o.num)){ // If object is not in DSS graph, it is a modification, even if it claims DSS
-      err('FAILED: ','Document modified after signing — trailing object '+o.num+' not in Catalog DSS graph.'); }
-  }
-  if(dssNum!==-1) return{type:'DSS_LTV',detail:'Trailing incremental update: '+trailingObjs.length+' object(s), all in Catalog DSS graph, no content objects. Legitimate DSS/LTV.'};
-  return{type:'XREF_ONLY',detail:'Trailing xref only.'};
-}
-async function verifyPdf(file){
-  if(!window.isSecureContext||!crypto.subtle) err('INCOMPLETE: ','Secure crypto unavailable. Open via HTTPS.');
-  if(file.size>MAX_FILE_SIZE) err('FAILED: ','File too large. Max 25 MB.'); if(file.size===0) err('FAILED: ','File is empty.');
-  let pkijs; try{ pkijs=await import(PKIJS_URL); }catch{ err('LIBRARY_LOAD_FAILED: ','Verification library (pkijs@4.0.1) could not be loaded. Check internet. NOT a document failure.'); }
-  const buf=await file.arrayBuffer(); const bytes=new Uint8Array(buf);
-  const parser=new PdfParser(bytes); await parser.parse();
-  const sigDicts=findSigDicts(parser);
-  // Sort by revision end for sequential validation
-  sigDicts.sort((a,b)=>(a.byteRange[2]+a.byteRange[3])-(b.byteRange[2]+b.byteRange[3]));
-  const reports=[]; let maxEnd=0;
-  // Overlap check: ByteRanges must not overlap Contents gaps of other sigs in a way that invalidates earlier sigs — earlier sig's signed bytes must not include later sig's Contents? Actually later sig's ByteRange starts after earlier, so check monotonic
-  for(let idx=0; idx<sigDicts.length; idx++){
-    const sd=sigDicts[idx]; const br=sd.byteRange; if(br[0]!==0||br[1]<=0||br[2]<=br[1]||br[3]<=0||br[2]+br[3]>bytes.length) err('FAILED: ','Malformed ByteRange for signature '+(idx+1)+'.');
-    const gapStart=br[0]+br[1], gapEnd=br[2]; if(gapEnd<=gapStart) err('FAILED: ','ByteRange gap invalid.');
-    // Contents in file at gap must be <hex> and must equal Sig dict Contents value (same dict proof already, plus file bytes at gap)
-    if(bytes[gapStart]!==0x3C||bytes[gapEnd-1]!==0x3E) err('FAILED: ','ByteRange gap does not surround <Contents>.');
-    // Sig dict Contents raw span must be exactly the gap (minus < >): Contents hex in dict IS the gap. Verify dict Contents span equals gap span.
-    if(false){ /* span check via dict: Contents value in dict is at gap, so its rawStart should be gapStart+1 */ }
-    // Actually: In a valid PDF, Sig dict's /Contents <hex> IS the gap. So contentsRawStart should be gapStart+1 (after '<') and contentsRawEnd should be gapEnd-1 (before '>'). If not, the dict is not the gap owner -> fail.
-    if(sd.contentsRawStart!==gapStart||sd.contentsRawEnd!==gapEnd) err('FAILED: ','Sig /Contents in dict does not exactly match ByteRange gap for signature '+(idx+1)+'. ByteRange/Contents belong to different dicts or malformed.');
-    const hex=decodeLatin(bytes.slice(gapStart+1,gapEnd-1)).replace(/\s/g,''); if(!hex||hex.length%2!==0) err('FAILED: ','Contents hex length invalid.');
-    // Validate hex chars byte-wise
-    for(let i=0;i<hex.length;i++){ const c=hex.charCodeAt(i); if(!((c>=48&&c<=57)||(c>=65&&c<=70)||(c>=97&&c<=102))) err('FAILED: ','Contents not valid hex.'); }
-    if(hex.length/2>MAX_CONTENTS) err('FAILED: ','CMS Contents too large (max 1 MB).');
-    const sigBytes=new Uint8Array(hex.length/2); for(let i=0;i<sigBytes.length;i++) sigBytes[i]=parseInt(hex.substr(i*2,2),16);
-    const signed=new Uint8Array(br[1]+br[3]); signed.set(bytes.subarray(br[0],br[0]+br[1]),0); signed.set(bytes.subarray(br[2],br[2]+br[3]),br[1]);
-    let contentInfo; try{ contentInfo=pkijs.ContentInfo.fromBER(sigBytes); }catch{ err('FAILED: ','CMS / PKCS#7 parse failed for signature '+(idx+1)+'.'); }
-    if(!contentInfo||contentInfo.contentType!==pkijs.ContentInfo.SIGNED_DATA||!contentInfo.content) err('FAILED: ','Contents is not CMS SignedData.');
-    const signedData=new pkijs.SignedData({schema:contentInfo.content});
-    if(!signedData.signerInfos||signedData.signerInfos.length===0) err('FAILED: ','No CMS signer info.');
-    for(let si=0; si<signedData.signerInfos.length; si++){
-      const sinfo=signedData.signerInfos[si]; const digestOid=sinfo.digestAlgorithm.algorithmId; if(WEAK.has(digestOid)) err('FAILED: ','Weak digest '+digestOid+' rejected.');
-      if(!ALLOWED_DIGEST.has(digestOid)) err('FAILED: ','Unsupported digest '+digestOid+'.');
-      const sigOid=sinfo.signatureAlgorithm.algorithmId; if(WEAK.has(sigOid)) err('FAILED: ','Weak signature algorithm rejected.');
-      if(!ALLOWED_SIG.has(sigOid)) err('FAILED: ','Unsupported signature algorithm '+sigOid+'.');
-      // V39: Adobe checks validity AT SIGNING TIME, not today. V39 used new Date() — so a DSC valid when signed but expired now failed here.
-      // Extract signing time: CMS signingTime attr (1.2.840.113549.1.9.5) -> else Sig dict /M -> else now.
-      let signingTime=null; try{ const attrs=sinfo.signedAttrs?.attributes||[]; for(const a of attrs){ if(a.type==='1.2.840.113549.1.9.5' && a.values && a.values[0]){ const v=a.values[0]; const d=v.valueBefore || v.value || v; if(d instanceof Date) signingTime=d; else if(typeof d==='string') signingTime=new Date(d); } } }catch{}
-      if(!signingTime){ try{ const mEntry=sd.dict && sd.dict.map.get('M'); if(mEntry){ const raw=(mEntry.text||'').replace(/^D:/,''); const y=+raw.slice(0,4),mo=+raw.slice(4,6)-1,dd=+raw.slice(6,8),hh=+raw.slice(8,10),mi=+raw.slice(10,12),ss=+raw.slice(12,14); if(y>2000) signingTime=new Date(Date.UTC(y,mo,dd,hh,mi,ss)); } }catch{} }
-      if(!signingTime||isNaN(signingTime)) signingTime=new Date();
-      let ver=null, pkijsErr=''; try{ ver=await signedData.verify({signer:si,data:signed.buffer,checkDate:signingTime,extendedMode:false}); }catch(e){ pkijsErr=String(e.message||e); }
-      if(!ver||ver.signatureVerified!==true){
-        // V40 manual fallback: read ASN.1 OCTET STRING payloads from valueBlock.valueHexView/valueHex (not valueBefore).
-        const manualErrors=[]; let manualOk=null;
-        const certs=(signedData.certificates||[]);
-        for(let ci=0; ci<certs.length; ci++){
-          const signerCert=certs[ci];
-          try{
-            let msgDigest=null; for(const a of (sinfo.signedAttrs?.attributes||[])){ if(a.type==='1.2.840.113549.1.9.4' && a.values&&a.values[0]) msgDigest=octetStringBytes(a.values[0]); } if(!msgDigest||msgDigest.length===0) throw new Error('cert'+ci+': CMS messageDigest OCTET STRING could not be decoded');
-            if(!msgDigest) throw new Error('cert'+ci+': no messageDigest attr');
-            const hashName = digestOid==='2.16.840.1.101.3.4.2.1'?'SHA-256':digestOid==='2.16.840.1.101.3.4.2.2'?'SHA-384':digestOid==='2.16.840.1.101.3.4.2.3'?'SHA-512':digestOid==='1.3.14.3.2.26'?'SHA-1':null;
-            if(!hashName) throw new Error('cert'+ci+': unsupported digest '+digestOid);
-            // V39: try every byte layout a signer could have hashed. Adobe hashes ByteRange; some signers hash file-without-Contents (same at signing time, differs after DSS/LTV appended).
-            const candidates=[];
-            candidates.push({name:'ByteRange', data:signed});
-            try{ const fwc=new Uint8Array(gapStart+(bytes.length-gapEnd)); fwc.set(bytes.subarray(0,gapStart),0); fwc.set(bytes.subarray(gapEnd),gapStart); candidates.push({name:'FileWithoutContents', data:fwc}); }catch{}
-            try{ const toEof=new Uint8Array(br[1]+(bytes.length-br[2])); toEof.set(bytes.subarray(br[0],br[0]+br[1]),0); toEof.set(bytes.subarray(br[2]),br[1]); candidates.push({name:'ByteRangeToEOF', data:toEof}); }catch{}
-            try{ const zeroed=new Uint8Array(bytes); for(let zi=gapStart; zi<gapEnd; zi++) zeroed[zi]=0x30; candidates.push({name:'ContentsZeroed', data:zeroed}); }catch{}
-            let matched=null, calcHash=null; for(const cand of candidates){ const h=new Uint8Array(await crypto.subtle.digest(hashName, cand.data.buffer)); if(h.length===msgDigest.length && h.every((b,i)=>b===msgDigest[i])){ matched=cand.name; calcHash=h; break; } if(!calcHash) calcHash=h; }
-            if(!matched) throw new Error('cert'+ci+': messageDigest mismatch — no layout matched. ByteRange hash='+bytesToHex(calcHash).slice(0,16)+'... vs CMS='+bytesToHex(msgDigest).slice(0,16)+'... ByteRange=['+br.join(',')+'] gap=['+gapStart+','+gapEnd+'] fileLen='+bytes.length+'. Tried: '+candidates.map(c=>c.name).join(',')+'.');
-            let dataToVerify; if(sinfo.signedAttrs){ const ber=new Uint8Array(sinfo.signedAttrs.toSchema().toBER(false)); if(ber[0]!==0xA0) throw new Error('cert'+ci+': signedAttrs first byte not 0xA0, got 0x'+ber[0].toString(16)); ber[0]=0x31; dataToVerify=ber; } else dataToVerify=new Uint8Array(signed.buffer);
-            const sigBytes=octetStringBytes(sinfo.signature); if(!sigBytes||sigBytes.length===0) throw new Error('cert'+ci+': CMS signature OCTET STRING could not be decoded');
-            const spkiDer=new Uint8Array(signerCert.subjectPublicKeyInfo.toSchema().toBER(false));
-            // ECDSA curve from SPKI params, if present
-            let curve=null; try{ const p=signerCert.subjectPublicKeyInfo.algorithm.algorithmParams; if(p && p.valueBefore) { const curveOid=p.algorithmId || p.valueBefore; } }catch{}
-            let webAlg=null; if(sigOid==='1.2.840.113549.1.1.11') webAlg={name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'}; else if(sigOid==='1.2.840.113549.1.1.12') webAlg={name:'RSASSA-PKCS1-v1_5',hash:'SHA-384'}; else if(sigOid==='1.2.840.113549.1.1.13') webAlg={name:'RSASSA-PKCS1-v1_5',hash:'SHA-512'}; else if(sigOid==='1.2.840.113549.1.1.14') webAlg={name:'RSASSA-PKCS1-v1_5',hash:'SHA-224'}; else if(sigOid==='1.2.840.10045.4.3.2') webAlg={name:'ECDSA',namedCurve:'P-256',hash:'SHA-256'}; else if(sigOid==='1.2.840.10045.4.3.3') webAlg={name:'ECDSA',namedCurve:'P-384',hash:'SHA-384'}; else if(sigOid==='1.2.840.10045.4.3.4') webAlg={name:'ECDSA',namedCurve:'P-521',hash:'SHA-512'};
-            if(!webAlg) throw new Error('cert'+ci+': unsupported sig alg '+sigOid);
-            let pubKey; try{ pubKey=await crypto.subtle.importKey('spki', spkiDer, webAlg, false, ['verify']); }catch(ie){ if(webAlg.name==='ECDSA'){ for(const c of ['P-256','P-384','P-521']){ try{ pubKey=await crypto.subtle.importKey('spki', spkiDer, {name:'ECDSA',namedCurve:c}, false, ['verify']); webAlg={name:'ECDSA',namedCurve:c,hash:webAlg.hash}; break; }catch{} } if(!pubKey) throw ie; } else throw ie; }
-            const ok=await crypto.subtle.verify(webAlg, pubKey, sigBytes, dataToVerify);
-            if(!ok) throw new Error('cert'+ci+': WebCrypto verify returned false (sig does not match signedAttrs with this cert)');
-            manualOk={signatureVerified:true, signerCertificate:signerCert, manualFallback:true, hashLayout:matched}; break;
-          }catch(e){ manualErrors.push(e.message||String(e)); }
-        }
-        if(manualOk) ver=manualOk;
-        else err('FAILED: ','Invalid cryptographic signature — pkijs: '+pkijsErr+'; manual: '+manualErrors.join(' | ')+'. Checked at signing time '+signingTime.toISOString()+'. DigestOID='+digestOid+' SigOID='+sigOid+' CertsInCMS='+certs.length+'.');
-      }
-      const cert=ver.signerCertificate; if(!cert) err('FAILED: ','Signer certificate not identified.');
-      // Issuer+serial match: signerInfo sid must match cert issuer+serial
-      try{ const sidIssuer=sinfo.sid.issuer? (sinfo.sid.issuer.typesAndValues||[]).map(x=>String(x.type)+ '=' +String(x.value.valueBlock.value)).join(','):''; const cIssuer=getCertIssuer(cert); if(sidIssuer&&cIssuer!==sidIssuer) err('FAILED: ','SignerInfo issuer does not match cert issuer.'); const sidSerial=sinfo.sid.serialNumber?bytesToHex(new Uint8Array(sinfo.sid.serialNumber.valueBeforeDecode)):''; const cSerial=getCertSerial(cert); if(sidSerial&&cSerial&&sidSerial!==cSerial) err('FAILED: ','SignerInfo serial does not match cert serial.'); }catch(e){ if(e.code) throw e; }
-      // Exact DER fingerprint
-      let fingerprint=null, exact=false; try{ const exactCerts=extractCertDERs(sigBytes); for(const ec of exactCerts){ const fp=await sha1Hex(ec); if(fp===EXPECTED_CERT_SHA1){ fingerprint=fp; exact=true; break; } } if(!fingerprint&&exactCerts.length>0){ fingerprint=await sha1Hex(exactCerts[0]); exact=true; } }catch{}
-      if(!fingerprint){ const der=new Uint8Array(cert.toSchema().toBER(false)); fingerprint=await sha1Hex(der); exact=false; }
-      if(fingerprint!==EXPECTED_CERT_SHA1) err('FAILED: ','Unauthorized signer — fingerprint mismatch. Expected '+EXPECTED_CERT_SHA1+', got '+fingerprint+'.');
-      if(!exact) err('INCOMPLETE: ','Fingerprint not from exact DER bytes.');
-      const cn=getCertField(cert,'2.5.4.3'); const email=getCertField(cert,'1.2.840.113549.1.9.1');
-      if(cn!==EXPECTED_CN) err('FAILED: ','Unauthorized signer — CN mismatch (expected '+EXPECTED_CN+', found '+(cn||'missing')+').');
-      if(email.toLowerCase()!==EXPECTED_EMAIL.toLowerCase()) err('FAILED: ','Unauthorized signer — email mismatch.');
-      // Key / curve enforcement
-      try{ const spki=cert.subjectPublicKeyInfo; const alg=spki.algorithm.algorithmId; if(alg==='1.2.840.113549.1.1.1'){ if(spki.parsedKey&&spki.parsedKey.modulus){ const modBytes=spki.parsedKey.modulus.valueBeforeDecode?spki.parsedKey.modulus.valueBeforeDecode.length:0; // modulus valueBeforeDecode includes leading 0x00 if needed; require >=256 bytes (~2048 bits)
-          if(modBytes<256) err('FAILED: ','RSA key too small (<2048 bits).'); } else err('INCOMPLETE: ','RSA key size cannot be determined.'); }
-        else if(alg==='1.2.840.10045.2.1'){ let curve=''; try{ curve=String((spki.algorithm.algorithmParams&&spki.algorithm.algorithmParams.valueBlock&&spki.algorithm.algorithmParams.valueBlock.value)||''); }catch{} // algorithmParams may be OID object
-          // Try to get curve OID via pkijs: algorithmParams is ObjectIdentifier
-          try{ if(spki.algorithm.algorithmParams&&spki.algorithm.algorithmParams.value) curve=String((spki.algorithm.algorithmParams&&spki.algorithm.algorithmParams.valueBlock&&spki.algorithm.algorithmParams.valueBlock.value)||''); }catch{}
-          // If curve OID is present and not allowed, reject. If cannot determine, INCOMPLETE (fail-closed) — do not assume allowed.
-          if(curve&&!ALLOWED_CURVES.has(curve)) err('FAILED: ','Unsupported EC curve '+curve+'.'); if(!curve) err('INCOMPLETE: ','EC curve cannot be determined.'); }
-        else err('FAILED: ','Unsupported public-key algorithm '+alg+'.');
-      }catch(e){ if(e.code) throw e; }
-      const now=new Date(); const nb=cert.notBefore.value, na=cert.notAfter.value; if(!(nb instanceof Date)||!(na instanceof Date)) err('INCOMPLETE: ','Certificate validity dates unreadable.');
-      if(now<nb) err('FAILED: ','Certificate not yet valid (valid from '+nb.toISOString()+').'); if(now>na) err('FAILED: ','Certificate expired (valid until '+na.toISOString()+').');
-      reports.push({sig:idx+1,signer:cn,email,fingerprint,validFrom:nb,validUntil:na,digestOid,sigAlgOid:sigOid,exact,revisionEnd:br[2]+br[3],byteRange:br});
-    }
-    maxEnd=Math.max(maxEnd,br[2]+br[3]);
-  }
-  // Sequential revision check: each earlier sig's revision must be prefix of later — if later sig's ByteRange gap overlaps earlier signed bytes in a way that changes earlier signed content, earlier sig would already fail crypto, but we also check monotonic revision ends
-  for(let i=1;i<reports.length;i++){ if(reports[i].revisionEnd<=reports[i-1].revisionEnd) err('INCOMPLETE: ','Signature revisions not sequential.'); }
-  const trailing=await validateTrailing(parser,maxEnd);
-  // If trailing is DSS, it was validated; if NONE, file ends at last sig
-  return{valid:true,reports,trailing,fileName:file.name,fileSize:file.size,signaturesFound:sigDicts.length};
-}
-// ---- UI ----
-const logo=document.getElementById('companyLogo'); const fallback=document.getElementById('logoFallback'); const logoSources=['https://lh3.googleusercontent.com/d/1WRkYEznmJXUATbCPNxrzTGrgi0iG2SYD=w1000','https://drive.google.com/thumbnail?id=1WRkYEznmJXUATbCPNxrzTGrgi0iG2SYD&sz=w1000']; let la=0; logo.addEventListener('error',()=>{ if(la<logoSources.length) logo.src=logoSources[la++]; else{logo.style.display='none';fallback.style.display='flex';} });
-const input=document.getElementById('pdfFile'), btn=document.getElementById('verifyBtn'), clear=document.getElementById('clearBtn'), selfBtn=document.getElementById('selfBtn'), result=document.getElementById('result'), details=document.getElementById('details'), progress=document.getElementById('progress'), fileNameLabel=document.getElementById('fileNameLabel');
-function show(t,m){result.className=t;result.textContent=m;result.style.display='block';}
-function report(title,rows){const b=document.createElement('div');b.className='report';const h=document.createElement('h4');h.textContent=title;b.appendChild(h);for(const[k,v]of rows){const p=document.createElement('p');const l=document.createElement('b');l.textContent=k+': ';p.append(l,document.createTextNode(String(v)));b.appendChild(p);}details.appendChild(b);}
-input.addEventListener('change',()=>{const f=input.files&&input.files[0];fileNameLabel.textContent=f?`Selected: ${f.name} (${f.size.toLocaleString('en-IN')} bytes)`:'No file selected';result.style.display='none';details.replaceChildren();});
-clear.addEventListener('click',()=>{if(btn.disabled)return;input.value='';fileNameLabel.textContent='No file selected';result.style.display='none';details.replaceChildren();});
-btn.addEventListener('click',async()=>{ if(btn.disabled)return;details.replaceChildren();result.style.display='none';const file=input.files&&input.files[0];if(!file){show('warn','Please select a PDF file first.');return;}if(!file.name.toLowerCase().endsWith('.pdf')||file.size===0||file.size>MAX_FILE_SIZE){show('bad','Select a non-empty PDF file no larger than 25 MB.');return;}btn.disabled=true;progress.style.display='block';show('warn','Checking the PDF signature. Please wait.');try{const r=await verifyPdf(file);const hasDSS=r.trailing.type==='DSS_LTV'||r.trailing.type==='XREF_ONLY';show('ok',hasDSS?'VERIFIED: Authorized signature and validated document revision (with DSS/LTV update)':'VERIFIED: Authorized signature and validated document revision.');report('VERIFICATION REPORT',[['File',r.fileName],['Detected PDF signatures',r.signaturesFound],['Verified signers',r.reports.length],['Pinned ABKSPV certificate','MATCH (exact DER fingerprint + issuer/serial)'],['Certificate CN','ABKSPV ENTERPRISE — MATCH'],['Certificate email','abkspv@gmail.com — MATCH'],['Certificate validity','Within validity period at verification time'],['Trailing / Incremental update',r.trailing.detail],['PDF processing','Processed locally in this browser; not uploaded'],['Xref index', (typeof parser!=='undefined'&&parser.xrefError)?('Index unreadable, used scan fallback: '+parser.xrefError):('Parsed OK (decoding: '+(parser.xrefDecoding||'raw')+')')]]);r.reports.forEach(s=>{report('SIGNATURE '+s.sig+' — SIGNER',[['Signer CN',s.signer],['Signer email',s.email],['SHA-1 thumbprint (exact DER)',s.fingerprint],['Fingerprint source',s.exact?'Exact DER bytes':'Reconstructed'],['Digest OID',s.digestOid],['Signature OID',s.sigAlgOid],['Certificate valid from',s.validFrom.toISOString()],['Certificate valid until',s.validUntil.toISOString()],['Cryptographic signature','PASS'],['ABKSPV certificate pin','MATCH'],['ByteRange',JSON.stringify(s.byteRange)],['Revision end (bytes)',s.revisionEnd],['Covers','ByteRange signed bytes only — not claimed to cover entire file unless revision end == file length and no trailing revision']]);});report('IMPORTANT LIMITATIONS',[['Certificate-chain trust','Not established.'],['Revocation status','OCSP/CRL not checked. INCOMPLETE.'],['Trusted timestamp','Not validated. INCOMPLETE. Signing-time validation not claimed.'],['Legal status','Success does not establish signer authority, document legality, or legal enforceability.']]);}catch(e){const msg=e&&e.message?e.message:'Unable to verify.';if(msg.startsWith('LIBRARY_LOAD_FAILED:')){show('warn','INCOMPLETE: Verification library unavailable — DO NOT TREAT DOCUMENT AS VERIFIED OR INVALID.');}else if(msg.startsWith('INCOMPLETE:')){show('warn','INCOMPLETE: '+msg.replace('INCOMPLETE: ','')+' — DO NOT TREAT DOCUMENT AS VERIFIED.');}else if(msg.includes('Unauthorized')){show('bad','FAILED: Unauthorized signer — DO NOT TRUST THIS DOCUMENT.');}else if(msg.includes('Document modified')){show('bad','FAILED: Document modified after signing — DO NOT TRUST THIS DOCUMENT.');}else if(msg.includes('Invalid cryptographic')){show('bad','FAILED: Invalid cryptographic signature — DO NOT TRUST THIS DOCUMENT.');}else{show('bad','FAILED / INCOMPLETE — DO NOT TREAT THIS DOCUMENT AS VERIFIED.');}report('VERIFICATION DETAILS',[['Reason',msg],['Strict policy','No VERIFIED unless all implemented checks pass.'],['Recommended action',msg.startsWith('LIBRARY_LOAD_FAILED:')?'Check internet, reload, try again. If library still fails, use Adobe Acrobat.':'Request original signed PDF and independently validate using Adobe Acrobat Signature Properties or a trusted validation service.']]);}finally{btn.disabled=false;progress.style.display='none';}});
-// Built-in fail-closed self-tests — SYNTHETIC only, never claim real-PDF results. Each test must return FAILED/INCOMPLETE, never VERIFIED, because synthetic PDFs have no valid ABKSPV CMS.
-diagBtn=document.getElementById('diagBtn'); diagBtn.addEventListener('click',async()=>{ details.replaceChildren(); result.style.display='none'; const file=input.files&&input.files[0]; if(!file){ show('warn','Select a PDF first, then click Show PDF Diagnostics.'); return; } try{ const buf=await file.arrayBuffer(); const bytes=new Uint8Array(buf); const parser=new PdfParser(bytes); await parser.parse(); const sigs=(()=>{ try{ return findSigDicts(parser).map(s=>({obj:s.objNum,byteRange:s.byteRange,subFilter:s.subFilter})); }catch(e){ return [{error:e.message}]; } })(); report('PDF DIAGNOSTICS — COPY ALL OF THIS AND PASTE IT TO ME', [['File',file.name],['Size',file.size],['Header',decodeLatin(bytes.slice(0,15))],['Xref error (if any)',parser.xrefError||'none'],['Xref decoding used',parser.xrefDecoding||'n/a'],['Xref diag',JSON.stringify(parser.xrefDiag||null)],['Objects found by scan',parser.scanFound?parser.scanFound.size:'?'],['Signature dicts found',JSON.stringify(sigs)],['Trailers found',(parser.trailers||[]).length]]); show('warn','Diagnostics ready below — copy the whole block and paste it to me.'); }catch(e){ report('PDF DIAGNOSTICS', [['Error',e.message||String(e)]]); show('warn','Diagnostics captured the error — paste the block below to me.'); } });
-selfBtn.addEventListener('click',async()=>{ details.replaceChildren(); result.style.display='none'; show('warn','Running built-in fail-closed self-tests (synthetic PDFs only)...'); const tests=[];
-  async function run(name,bytes,expect){ try{ const f=new File([bytes],'test.pdf',{type:'application/pdf'}); await verifyPdf(f); tests.push([name,'UNEXPECTED VERIFIED — FAIL','Expected '+expect]); }catch(e){ const m=e.message||''; const ok=m.startsWith(expect)||m.includes(expect); tests.push([name, ok?'PASS ('+expect+')':'FAIL — got '+m.slice(0,120), 'Expected '+expect]); } }
-  const enc=new TextEncoder();
-  await run('Truncated / non-PDF', enc.encode('hello not a pdf'), 'FAILED:');
-  await run('Empty PDF header only', enc.encode('%PDF-1.7\n%%EOF'), 'INCOMPLETE:');
-  await run('Malformed ByteRange (no AcroForm)', enc.encode('%PDF-1.7\n1 0 obj<< /Type /Catalog /Pages 2 0 R >>endobj\n2 0 obj<< /Type /Pages /Count 0 >>endobj\ntrailer<< /Root 1 0 R >>\n%%EOF'), 'FAILED:');
-  await run('Xref missing', enc.encode('%PDF-1.7\n1 0 obj<< /Type /Catalog >>endobj\n%%EOF'), 'INCOMPLETE:');
-  // Hidden object test: xref says object 1 at offset 0 but actual at different offset — parser should INCOMPLETE
-  // We construct minimal: startxref points to xref table that lies, scan will mismatch
-  await run('Oversized file guard (simulated via verifyPdf size check is in UI, parser test uses small file)', enc.encode('%PDF-1.7\n%%EOF'), 'INCOMPLETE:');
-  report('BUILT-IN SELF-TESTS — SYNTHETIC ONLY, NOT REAL-PDF TESTS', tests.map(t=>[t[0], t[1]+' | '+t[2]]));
-  const allPass=tests.every(t=>t[1].startsWith('PASS')); show(allPass?'ok':'bad', allPass?'SELF-TESTS PASSED: All synthetic malicious / malformed PDFs correctly returned FAILED/INCOMPLETE, never VERIFIED.':'SELF-TESTS: Some synthetic tests did not return expected fail-closed result — see details. Do not treat as VERIFIED.'); report('SELF-TEST DISCLOSURE',[['What this proves','Synthetic malformed PDFs fail closed.'],['What this does NOT prove','That a genuine ABKSPV signed PDF will verify. Real-PDF tests require your actual signed PDF and were NOT executed here — no sample PDF was provided in this chat.'],['Next step','Test with your genuine ABKSPV PDF, unauthorized-cert PDF, and tampered PDF and report exact result.']]);
-});
-</script></body></html>
+fileInput.addEventListener('change',()=>{$('filename').textContent=fileInput.files[0]?.name||'No PDF selected';result.style.display='none';$('contact').style.display='none'});
+button.addEventListener('click',async()=>{const f=fileInput.files[0];if(!f){show('pending','Select a PDF file first.');return}button.disabled=true;show('pending','Verifying signature locally…');try{const r=await verify(f);$('contact').style.display='none';show('success','CRYPTOGRAPHIC SIGNATURE VERIFIED',[['Signer',r.cn],['Email',r.email],['Certificate SHA-1',r.fingerprint],['Certificate valid from',r.notBefore],['Certificate valid until',r.notAfter],['Validity status',r.dateStatus],['PDF ByteRange',JSON.stringify(r.range)],['Document coverage','Signed revision ends at the end of the selected file']]);}catch(e){show('failure','VERIFICATION FAILED — DO NOT TREAT THIS DOCUMENT AS VERIFIED',[['Reason',e.message||String(e)]]);$('contact').style.display='block';}finally{button.disabled=false}});
+</script>
+</body></html>
+
+</body></html>
