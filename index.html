@@ -28,7 +28,7 @@ const PIN='7D630B0822DAB1130CBC00FBA28983A721B769EE';
 const MAX=25*1024*1024;
 const $=id=>document.getElementById(id), fileInput=$('pdf'), button=$('verify'), result=$('result');
 const enc=new TextEncoder();
-function show(kind,title,rows=[]){result.className='result '+kind;result.replaceChildren();const h=document.createElement('h3');h.textContent=title;result.append(h);for(const [k,v] of rows){const d=document.createElement('div');d.className='row';const b=document.createElement('span');b.className='key';b.textContent=k+': ';d.append(b,document.createTextNode(String(v)));result.append(d)}}
+function show(kind,title,rows=[]){result.style.display='block';result.className='result '+kind;result.replaceChildren();const h=document.createElement('h3');h.textContent=title;result.append(h);for(const [k,v] of rows){const d=document.createElement('div');d.className='row';const b=document.createElement('span');b.className='key';b.textContent=k+': ';d.append(b,document.createTextNode(String(v)));result.append(d)}}
 function fail(message){throw new Error(message)}
 function hex(b){return [...b].map(x=>x.toString(16).padStart(2,'0')).join('').toUpperCase()}
 async function digest(name,data){return new Uint8Array(await crypto.subtle.digest(name,data))}
@@ -80,9 +80,33 @@ async function verify(file){if(!isSecureContext||!crypto.subtle)fail('Secure bro
  const now=new Date(),notBefore=cert.notBefore.value,notAfter=cert.notAfter.value;const dateStatus=now>=notBefore&&now<=notAfter?'Currently within certificate validity period':'Certificate is outside its current validity period';
  return{fingerprint:certHash,cn:field('2.5.4.3'),email:field('1.2.840.113549.1.9.1'),notBefore:notBefore.toISOString(),notAfter:notAfter.toISOString(),dateStatus,range:sig.br};
 }
-fileInput.addEventListener('change',()=>{$('filename').textContent=fileInput.files[0]?.name||'No PDF selected';result.style.display='none';$('contact').style.display='none'});
-button.addEventListener('click',async()=>{const f=fileInput.files[0];if(!f){show('pending','Select a PDF file first.');return}button.disabled=true;show('pending','Verifying signature locally…');try{const r=await verify(f);$('contact').style.display='none';show('success','CRYPTOGRAPHIC SIGNATURE VERIFIED',[['Signer',r.cn],['Email',r.email],['Certificate SHA-1',r.fingerprint],['Certificate valid from',r.notBefore],['Certificate valid until',r.notAfter],['Validity status',r.dateStatus],['PDF ByteRange',JSON.stringify(r.range)],['Document coverage','Signed revision ends at the end of the selected file']]);}catch(e){show('failure','VERIFICATION FAILED — DO NOT TREAT THIS DOCUMENT AS VERIFIED',[['Reason',e.message||String(e)]]);$('contact').style.display='block';}finally{button.disabled=false}});
+async function runVerification(){
+ const f=fileInput.files?.[0];
+ if(!f){show('pending','Select a PDF file first.');return}
+ button.disabled=true;
+ show('pending','Verifying signature locally…');
+ try{
+  const r=await verify(f);
+  $('contact').style.display='none';
+  show('success','CRYPTOGRAPHIC SIGNATURE VERIFIED',[
+   ['Signer',r.cn],['Email',r.email],['Certificate SHA-1',r.fingerprint],
+   ['Certificate valid from',r.notBefore],['Certificate valid until',r.notAfter],
+   ['Validity status',r.dateStatus],['PDF ByteRange',JSON.stringify(r.range)],
+   ['Document coverage','Signed revision ends at the end of the selected file']
+  ]);
+ }catch(e){
+  show('failure','VERIFICATION FAILED — DO NOT TREAT THIS DOCUMENT AS VERIFIED',[
+   ['Reason',e?.message||String(e)],
+   ['Troubleshooting','Check your internet connection and open this page using the GitHub Pages HTTPS address.']
+  ]);
+  $('contact').style.display='block';
+ }finally{button.disabled=false}
+}
+fileInput.addEventListener('change',()=>{
+ $('filename').textContent=fileInput.files[0]?.name||'No PDF selected';
+ result.style.display='none';$('contact').style.display='none';
+ if(fileInput.files.length){show('pending','PDF selected. Starting verification…');runVerification();}
+});
+button.addEventListener('click',runVerification);
 </script>
-</body></html>
-
 </body></html>
