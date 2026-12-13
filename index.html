@@ -8,7 +8,7 @@
 :root{--navy:#102b45;--gold:#c9a227;--ink:#1d2935;--muted:#64748b;--line:#e2e8f0;--bg:#f1f4f7;--green:#087443;--red:#a32222;--amber:#925d08}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arial,sans-serif}
 main{max-width:760px;margin:7vh auto;padding:16px}.panel{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:clamp(20px,4vw,34px);box-shadow:0 8px 28px #102b4510}
-h1{margin:0 0 8px;color:var(--navy);font-size:25px}p{color:var(--muted)}.drop{margin:22px 0;padding:24px;border:2px dashed #b7c3cf;border-radius:10px;background:#fafcff;text-align:center}
+h1{margin:0 0 8px;color:var(--navy);font-size:25px}p{color:var(--muted)}.brand{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 0 24px;padding:0 0 20px;border-bottom:1px solid var(--line);text-align:left}.brand-logo{width:96px;height:96px;object-fit:contain;flex:0 0 96px}.brand-logo-fallback{display:none;width:96px;height:96px;flex:0 0 96px;border:2px solid var(--gold);border-radius:14px;align-items:center;justify-content:center;background:var(--navy);color:#fff;font-size:25px;font-weight:800;letter-spacing:1px}.brand-copy{min-width:0}.brand-copy strong{display:block;color:var(--navy);font-size:23px;line-height:1.2;letter-spacing:.5px}.brand-copy span{display:block;margin-top:5px;color:var(--muted);font-size:13px}.brand-copy b{color:var(--ink)}.drop{margin:22px 0;padding:24px;border:2px dashed #b7c3cf;border-radius:10px;background:#fafcff;text-align:center}
 input[type=file]{max-width:100%;padding:12px;background:white;border:1px solid var(--line);border-radius:7px}button{border:0;border-radius:7px;background:var(--navy);color:white;padding:13px 24px;font-weight:bold;cursor:pointer}button:disabled{opacity:.55;cursor:wait}
 .result{display:none;margin-top:20px;padding:18px;border-radius:9px;overflow-wrap:anywhere}.success{display:block;background:#e5f7ed;border:1px solid #9bd7b3;color:#075c35}.failure{display:block;background:#fff0f0;border:1px solid #e5aaaa;color:#8c1e1e}.pending{display:block;background:#fff7e5;border:1px solid #e7ce8c;color:#80520b}.row{padding:8px 0;border-bottom:1px solid #ffffff80}.row:last-child{border:0}.key{font-weight:bold}
 .contact{display:none;margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:9px;background:#f8fafc}.contact h2{font-size:16px;margin:0 0 8px;color:var(--navy)}.contact a{color:var(--navy);font-weight:bold;text-decoration:none}.contact p{margin:6px 0}.small{font-size:12px;color:var(--muted);margin-top:18px}
@@ -16,6 +16,10 @@ input[type=file]{max-width:100%;padding:12px;background:white;border:1px solid v
 </head>
 <body>
 <main><section class="panel">
+<div class="brand">
+<img id="companyLogo" class="brand-logo" src="logo.png" alt="ABKSPV ENTERPRISE logo">
+<div class="brand-copy"><strong>ABKSPV ENTERPRISE</strong><span>Founder: <b>A B K STITHA PRAGNEY VAISHWIKH</b></span></div>
+</div>
 <h1>PDF Digital Signature Verification</h1>
 <p>Select a digitally signed PDF to verify its signature. The file is processed locally in your browser and is not uploaded.</p>
 <div class="drop"><input id="pdf" type="file" accept="application/pdf,.pdf"><p id="filename">No PDF selected</p><button id="verify">VERIFY SIGNATURE</button></div>
