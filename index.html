@@ -35,6 +35,15 @@ const ALLOWED_CURVES=new Set(['1.2.840.10045.3.1.7','1.3.132.0.34','1.3.132.0.35
 const ALLOWED_SUBFILTER=new Set(['adbe.pkcs7.detached','ETSI.CAdES.detached']);
 function err(prefix,msg){const e=new Error(prefix+msg); e.code=prefix; throw e;}
 function bytesToHex(b){return Array.from(b,x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();}
+// PKIjs/asn1js OctetString bytes: valueBefore is not the OCTET STRING payload.
+function octetStringBytes(node){
+  const vb=node&&node.valueBlock;
+  const raw=(vb&&(vb.valueHexView||vb.valueHex))||(node&&node.valueHexView)||(node&&node.valueHex);
+  if(raw instanceof ArrayBuffer) return new Uint8Array(raw);
+  if(ArrayBuffer.isView(raw)) return new Uint8Array(raw.buffer,raw.byteOffset,raw.byteLength);
+  if(vb&&Array.isArray(vb.value)) return Uint8Array.from(vb.value);
+  return null;
+}
 async function sha256Hex(buf){const d=await crypto.subtle.digest('SHA-256',buf);return bytesToHex(new Uint8Array(d));}
 async function sha1Hex(buf){const d=await crypto.subtle.digest('SHA-1',buf);return bytesToHex(new Uint8Array(d));}
 function getCertField(cert,oid){try{for(const it of (cert.subject.typesAndValues||[])){if(String(it.type)===oid) return String(it.value.valueBlock.value||'');}}catch{}return '';}
@@ -365,13 +374,13 @@ async function verifyPdf(file){
       if(!signingTime||isNaN(signingTime)) signingTime=new Date();
       let ver=null, pkijsErr=''; try{ ver=await signedData.verify({signer:si,data:signed.buffer,checkDate:signingTime,extendedMode:false}); }catch(e){ pkijsErr=String(e.message||e); }
       if(!ver||ver.signatureVerified!==true){
-        // V39 manual fallback: try EVERY cert in CMS, granular errors, ECDSA namedCurve support.
+        // V40 manual fallback: read ASN.1 OCTET STRING payloads from valueBlock.valueHexView/valueHex (not valueBefore).
         const manualErrors=[]; let manualOk=null;
         const certs=(signedData.certificates||[]);
         for(let ci=0; ci<certs.length; ci++){
           const signerCert=certs[ci];
           try{
-            let msgDigest=null; for(const a of (sinfo.signedAttrs?.attributes||[])){ if(a.type==='1.2.840.113549.1.9.4' && a.values[0]) msgDigest=new Uint8Array(a.values[0].valueBefore); }
+            let msgDigest=null; for(const a of (sinfo.signedAttrs?.attributes||[])){ if(a.type==='1.2.840.113549.1.9.4' && a.values&&a.values[0]) msgDigest=octetStringBytes(a.values[0]); } if(!msgDigest||msgDigest.length===0) throw new Error('cert'+ci+': CMS messageDigest OCTET STRING could not be decoded');
             if(!msgDigest) throw new Error('cert'+ci+': no messageDigest attr');
             const hashName = digestOid==='2.16.840.1.101.3.4.2.1'?'SHA-256':digestOid==='2.16.840.1.101.3.4.2.2'?'SHA-384':digestOid==='2.16.840.1.101.3.4.2.3'?'SHA-512':digestOid==='1.3.14.3.2.26'?'SHA-1':null;
             if(!hashName) throw new Error('cert'+ci+': unsupported digest '+digestOid);
@@ -384,7 +393,7 @@ async function verifyPdf(file){
             let matched=null, calcHash=null; for(const cand of candidates){ const h=new Uint8Array(await crypto.subtle.digest(hashName, cand.data.buffer)); if(h.length===msgDigest.length && h.every((b,i)=>b===msgDigest[i])){ matched=cand.name; calcHash=h; break; } if(!calcHash) calcHash=h; }
             if(!matched) throw new Error('cert'+ci+': messageDigest mismatch — no layout matched. ByteRange hash='+bytesToHex(calcHash).slice(0,16)+'... vs CMS='+bytesToHex(msgDigest).slice(0,16)+'... ByteRange=['+br.join(',')+'] gap=['+gapStart+','+gapEnd+'] fileLen='+bytes.length+'. Tried: '+candidates.map(c=>c.name).join(',')+'.');
             let dataToVerify; if(sinfo.signedAttrs){ const ber=new Uint8Array(sinfo.signedAttrs.toSchema().toBER(false)); if(ber[0]!==0xA0) throw new Error('cert'+ci+': signedAttrs first byte not 0xA0, got 0x'+ber[0].toString(16)); ber[0]=0x31; dataToVerify=ber; } else dataToVerify=new Uint8Array(signed.buffer);
-            const sigBytes=new Uint8Array(sinfo.signature.valueBefore);
+            const sigBytes=octetStringBytes(sinfo.signature); if(!sigBytes||sigBytes.length===0) throw new Error('cert'+ci+': CMS signature OCTET STRING could not be decoded');
             const spkiDer=new Uint8Array(signerCert.subjectPublicKeyInfo.toSchema().toBER(false));
             // ECDSA curve from SPKI params, if present
             let curve=null; try{ const p=signerCert.subjectPublicKeyInfo.algorithm.algorithmParams; if(p && p.valueBefore) { const curveOid=p.algorithmId || p.valueBefore; } }catch{}
